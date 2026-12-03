@@ -37,7 +37,7 @@
       del.onclick = () => { list.splice(i, 1); save(list); render(); };
       links.append(link("https://finance.naver.com/item/main.naver?code=" + s.code, L1),
         link("https://finance.yahoo.com/quote/" + s.code + "." + s.mkt, L2),
-        link("https://www.tradingview.com/symbols/KRX-" + s.code + "/", L3), del);
+        link((document.documentElement.lang === "en" ? "https://www.tradingview.com" : "https://kr.tradingview.com") + "/symbols/KRX-" + s.code + "/", L3), del);
       tr.append(name, links);
       return tr;
     }));
