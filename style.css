@@ -35,13 +35,6 @@ small{font-weight:400;color:var(--sub)}
   body{padding-bottom:72px}
 }
 
-/* tape */
-.tape{background:var(--card);border-bottom:1px solid var(--line)}
-.tape .wrap{display:flex;align-items:center;gap:12px}
-.tv-tape{flex:1;min-width:0;min-height:46px}
-.tape p{margin:0;font-size:.68rem;white-space:nowrap}.tape p a{color:var(--sub);text-decoration:none}
-@media (max-width:759px){.tape p{display:none}.tape .wrap{padding:0}}
-
 .mast{display:flex;justify-content:space-between;gap:1rem;margin:18px 0 0;font-size:.8rem;font-weight:600;color:var(--sub);font-variant-numeric:tabular-nums}
 .mast p{margin:0}
 @media (max-width:759px){.mast p:last-child{display:none}}
