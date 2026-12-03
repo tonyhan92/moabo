@@ -1,22 +1,98 @@
+/* moabo: an inspection report / P&ID sheet. Two fonts only: IBM Plex Sans KR (headings), Pretendard (body). */
+:root{--paper:#f6f6f2;--ink:#1b1f24;--sub:#5b636d;--line:#d5d9de;--blue:#12355b;--orange:#d9480f;--tint:#eef1f5;--up:#c62828;--down:#1565c0;
+  --h:"IBM Plex Sans KR","Pretendard Variable",Pretendard,sans-serif;--b:"Pretendard Variable",Pretendard,-apple-system,"Malgun Gothic",sans-serif}
+@media (prefers-color-scheme:dark){:root{--paper:#12161b;--ink:#e6e8eb;--sub:#9aa3ad;--line:#2c333b;--blue:#8fb4dd;--orange:#ff8a4c;--tint:#1a2129;--up:#ef6b6b;--down:#6ea8ef}}
 *{box-sizing:border-box}
-body{margin:0;font:16px/1.65 -apple-system,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;color:#1d1d1f;background:#fafaf7}
-header{display:flex;flex-wrap:wrap;gap:.5rem 1rem;align-items:center;justify-content:space-between;padding:.8rem 1rem;background:#fff;border-bottom:1px solid #e5e5e0}
-.logo{font-weight:800;font-size:1.2rem;color:#0b5d3b;text-decoration:none}
-nav a{margin-left:.9rem;color:#333;text-decoration:none;font-size:.95rem}
-main{max-width:720px;margin:0 auto;padding:1rem}
-h1{font-size:1.35rem;line-height:1.4}h1 small{font-size:.9rem;color:#777;font-weight:400}
-h2{font-size:1.15rem;margin-top:2.2rem;border-top:2px solid #0b5d3b;padding-top:.8rem}
-h3{font-size:1.02rem;margin:0 0 .3rem}
-a{color:#0b5d3b}
-.news{padding-left:1.2rem}.news li{margin-bottom:1.4rem}.news p{margin:.2rem 0}
-.view{background:#eef6f1;padding:.4rem .6rem;border-radius:6px;font-size:.95rem}
-.src,.muted,.note{color:#777;font-size:.85rem}
-.stocks{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
-.stocks th,.stocks td{padding:.45rem .3rem;border-bottom:1px solid #e5e5e0;text-align:right}
-.stocks th:first-child,.stocks td:first-child{text-align:left}
-.up{color:#c62828}.down{color:#1565c0}
-.jobs{list-style:none;padding:0}.jobs li{padding:.6rem 0;border-bottom:1px solid #e5e5e0}
-.jobs span{display:block;color:#666;font-size:.88rem}
-.ad{margin:1.5rem 0;text-align:center}
-.samples{display:grid;gap:1rem}.samples img{width:100%;height:auto;border-radius:8px;border:1px solid #e5e5e0}
-footer{max-width:720px;margin:3rem auto 0;padding:1rem;color:#777;font-size:.8rem;border-top:1px solid #e5e5e0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 var(--b);word-break:keep-all;overflow-wrap:anywhere}
+a{color:var(--blue);text-underline-offset:3px}
+a:hover{color:var(--orange)}
+:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+h1,h2,h3,.logo,.mast,.tag,nav{font-family:var(--h)}
+h1{font-size:1.75rem;line-height:1.35;margin:.4rem 0 1rem;letter-spacing:-.01em}
+h2{font-size:1.2rem;line-height:1.4}
+h3{font-size:1.02rem;line-height:1.45;margin:0 0 .25rem}
+small{font-weight:400;color:var(--sub)}
+
+/* header: title block of a drawing sheet */
+.top{border-bottom:3px double var(--ink);background:var(--paper)}
+.top .wrap{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.4rem 1.5rem;padding-top:14px;padding-bottom:12px}
+.logo{font-size:1.45rem;font-weight:700;color:var(--ink);text-decoration:none;letter-spacing:-.02em}
+.logo span{margin-left:.5rem;font-size:.7rem;font-weight:500;letter-spacing:.2em;color:var(--sub)}
+nav{display:flex;flex-wrap:wrap;gap:.2rem 1.2rem;font-size:.92rem}
+@media (max-width:560px){nav{gap:.1rem .9rem;font-size:.88rem}.mast{grid-template-columns:1fr 1fr}.mast p:last-child{display:none}}
+nav a{color:var(--ink);text-decoration:none;padding:.2rem 0;border-bottom:2px solid transparent}
+nav a:hover{border-color:var(--orange);color:var(--ink)}
+
+.mast{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;border-bottom:1px solid var(--ink);font-size:.78rem;letter-spacing:.06em;color:var(--sub);font-variant-numeric:tabular-nums}
+.mast p{margin:.55rem 0}
+
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:40px;margin-top:28px}
+@media (min-width:920px){.grid{grid-template-columns:minmax(0,1fr) 340px}}
+
+/* inspection tag */
+.tag{display:inline-block;min-width:3.6em;padding:.05rem .45rem;border:1.5px solid var(--orange);color:var(--orange);font-size:.74rem;font-weight:700;letter-spacing:.04em;text-align:center;line-height:1.6;background:var(--paper)}
+.meta{display:flex;gap:.7rem;align-items:center;margin:0 0 .4rem;font-size:.82rem;color:var(--sub);font-variant-numeric:tabular-nums}
+
+.lead{padding-bottom:28px;border-bottom:1px solid var(--line)}
+.lead h2{font-size:clamp(1.45rem,3.2vw,2.05rem);line-height:1.3;margin:.3rem 0 .8rem;letter-spacing:-.02em}
+.lead h2 a,.rows h3 a{color:var(--ink);text-decoration:none}
+.lead h2 a:hover,.rows h3 a:hover{color:var(--blue);text-decoration:underline}
+.dek{font-size:1.06rem;color:var(--ink);margin:0 0 1rem}
+
+.view{margin:1rem 0;padding:.7rem .9rem;border-left:3px solid var(--blue);background:var(--tint);font-size:.95rem}
+.view b{display:block;font-family:var(--h);font-size:.75rem;letter-spacing:.08em;color:var(--blue);margin-bottom:.15rem}
+.src,.muted,.note{font-size:.84rem;color:var(--sub)}
+.src a{color:var(--sub)}
+
+.rule{margin:44px 0 0;padding:0 0 .45rem;border-bottom:1.5px solid var(--ink);font-size:1rem;letter-spacing:.02em}
+.rule small{margin-left:.4rem;font-size:.8rem}
+.rows{list-style:none;margin:0;padding:0}
+.rows li{display:grid;grid-template-columns:4.4rem minmax(0,1fr) auto;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
+.rows li .tag{align-self:start;margin-top:.15rem}
+.rows p{margin:0;font-size:.93rem;color:var(--sub)}
+.rows .view,.rows .src{margin-top:.5rem}
+.rows time{font-size:.8rem;color:var(--sub);font-variant-numeric:tabular-nums;white-space:nowrap}
+@media (max-width:560px){.rows li{grid-template-columns:minmax(0,1fr) auto}.rows li .tag{grid-column:1/-1;justify-self:start}}
+
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+caption{caption-side:bottom;text-align:left;padding-top:.4rem;font-size:.8rem;color:var(--sub)}
+th,td{padding:.5rem .35rem;border-bottom:1px solid var(--line);text-align:right;font-size:.93rem}
+th{font-family:var(--h);font-weight:500;font-size:.8rem;color:var(--sub)}
+th:first-child,td:first-child{text-align:left}
+.num{margin-top:18px}
+.up{color:var(--up)}.down{color:var(--down)}
+
+/* side panel: a boxed schedule on the sheet */
+.box{border:1.5px solid var(--ink);padding:16px 16px 10px;background:var(--paper)}
+@media (min-width:920px){.col-side{position:sticky;top:16px;align-self:start}}
+.box h2{margin:0 0 .3rem;font-size:1rem;letter-spacing:.04em}
+.box h3{margin:1.4rem 0 .3rem;font-size:.85rem;color:var(--sub);font-weight:500}
+.box .muted{margin:.2rem 0 .8rem}
+.watch td{padding:.45rem 0;font-size:.9rem;vertical-align:top}
+.watch td small{display:block;font-size:.72rem;font-variant-numeric:tabular-nums}
+.links{text-align:right;white-space:nowrap}
+.links a{margin-left:.55rem;font-size:.82rem}
+.watch-add{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:8px}
+.watch-add[hidden],button[hidden]{display:none}
+input,select,button{min-width:0;width:100%;font:inherit;font-size:.86rem;padding:.4rem .5rem;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:0}
+button{cursor:pointer;border-color:var(--ink)}
+button:hover{border-color:var(--orange);color:var(--orange)}
+.del{width:auto;margin-left:.55rem;padding:.05rem .35rem;font-size:.74rem;border-color:var(--line);color:var(--sub)}
+.reset{margin:.4rem 0 0;text-align:right}
+.reset button{width:auto;font-size:.78rem;padding:.15rem .5rem;border-color:var(--line);color:var(--sub)}
+.tradingview-widget-container{min-height:46px}
+
+.jobs{list-style:none;padding:0}.jobs li{padding:.6rem 0;border-bottom:1px solid var(--line)}
+.jobs span{display:block;color:var(--sub);font-size:.86rem}
+
+.story{max-width:700px;margin:28px 0 0}
+.story h2{margin:2rem 0 .5rem;padding-bottom:.3rem;border-bottom:1.5px solid var(--ink);font-size:1.05rem}
+.back{margin-top:2rem}
+.archive{padding-left:1.1rem}.archive li{margin:.45rem 0}.archive time{font-size:.8rem;color:var(--sub);margin-left:.4rem}
+.samples{display:grid;gap:1rem}.samples img{width:100%;height:auto;border:1px solid var(--line)}
+figure{margin:0}figcaption{font-size:.84rem;color:var(--sub);margin-top:.3rem}
+.ad{margin:28px 0;text-align:center}
+footer{margin-top:64px;padding-bottom:40px;font-size:.8rem;color:var(--sub)}
+footer p{margin:.3rem 0}footer p:first-child{border-top:1px solid var(--ink);padding-top:16px}footer a{color:var(--sub)}
