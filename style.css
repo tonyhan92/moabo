@@ -82,10 +82,8 @@ button:hover{border-color:var(--orange);color:var(--orange)}
 .del{width:auto;margin-left:.55rem;padding:.05rem .35rem;font-size:.74rem;border-color:var(--line);color:var(--sub)}
 .reset{margin:.4rem 0 0;text-align:right}
 .reset button{width:auto;font-size:.78rem;padding:.15rem .5rem;border-color:var(--line);color:var(--sub)}
-.tradingview-widget-container{min-height:46px}
 
-.jobs{list-style:none;padding:0}.jobs li{padding:.6rem 0;border-bottom:1px solid var(--line)}
-.jobs span{display:block;color:var(--sub);font-size:.86rem}
+
 
 .story{max-width:700px;margin:28px 0 0}
 .story h2{margin:2rem 0 .5rem;padding-bottom:.3rem;border-bottom:1.5px solid var(--ink);font-size:1.05rem}
@@ -93,6 +91,23 @@ button:hover{border-color:var(--orange);color:var(--orange)}
 .archive{padding-left:1.1rem}.archive li{margin:.45rem 0}.archive time{font-size:.8rem;color:var(--sub);margin-left:.4rem}
 .samples{display:grid;gap:1rem}.samples img{width:100%;height:auto;border:1px solid var(--line)}
 figure{margin:0}figcaption{font-size:.84rem;color:var(--sub);margin-top:.3rem}
-.ad{margin:28px 0;text-align:center}
+/* top strip: global indicators */
+.tape{border-bottom:1px solid var(--line);background:var(--paper)}
+.tape .wrap{display:flex;align-items:center;gap:12px}
+.tv-tape{flex:1;min-width:0;min-height:46px}
+.tape p{margin:0;font-size:.68rem;white-space:nowrap}.tape p a{color:var(--sub);text-decoration:none}
+@media (max-width:560px){.tape p{display:none}}
+nav .lang{margin-left:.4rem;padding:0 .45rem;border:1px solid var(--ink)}
+/* ad slots: fixed heights reserve space so the page does not jump when an ad loads */
+.ad{position:relative;margin:24px 0;text-align:center}
+.ad-label{display:block;margin-bottom:4px;font-size:.66rem;letter-spacing:.08em;color:var(--sub);text-align:left}
+.ad-top{min-height:110px}.ad-feed{min-height:120px}.ad-side{min-height:270px;margin-top:20px}
+.house a{display:grid;gap:4px;padding:16px 18px;border:1.5px dashed var(--blue);color:var(--ink);text-decoration:none;text-align:left;background:var(--tint)}
+.house a:hover{border-style:solid;color:var(--ink)}
+.house b{font-family:var(--h);font-size:1rem}.house span{font-size:.88rem;color:var(--sub)}
+.house em{font-style:normal;font-size:.84rem;color:var(--blue);font-weight:600}
+.ad-side .house a{min-height:240px;align-content:center}
+.rows .ad-row{display:block;padding:0;border-bottom:1px solid var(--line)}
+.rows .ad-row .ad{margin:16px 0}
 footer{margin-top:64px;padding-bottom:40px;font-size:.8rem;color:var(--sub)}
 footer p{margin:.3rem 0}footer p:first-child{border-top:1px solid var(--ink);padding-top:16px}footer a{color:var(--sub)}

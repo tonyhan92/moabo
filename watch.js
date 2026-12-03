@@ -10,11 +10,13 @@
     s.textContent = JSON.stringify(cfg);
     tv.append(s);
   }
-  const KEY = "moabo.watch.v1";
+  const KEY = "moabo.watch.v1";  // shared by the Korean and English pages
   const tbody = document.getElementById("watch-list");
   const form = document.getElementById("watch-add");
   const reset = document.getElementById("watch-reset");
   if (!tbody || !form || !reset) return;
+  const [L1, L2, L3] = JSON.parse(document.getElementById("watch").dataset.links);
+  const en = document.documentElement.lang === "en";
   const valid = s => s && /^\d{6}$/.test(s.code) && (s.mkt === "KS" || s.mkt === "KQ") && typeof s.name === "string";
   const defaults = [...tbody.rows].map(r => ({ code: r.querySelector("small").textContent, name: r.cells[0].firstChild.textContent, mkt: "KS" }));
   const load = () => {
@@ -30,12 +32,12 @@
       name.textContent = s.name || s.code;
       name.append(Object.assign(document.createElement("small"), { textContent: s.code }));
       links.className = "links";
-      const del = Object.assign(document.createElement("button"), { type: "button", className: "del", textContent: "빼기" });
-      del.setAttribute("aria-label", (s.name || s.code) + " 목록에서 빼기");
+      const del = Object.assign(document.createElement("button"), { type: "button", className: "del", textContent: en ? "Remove" : "빼기" });
+      del.setAttribute("aria-label", en ? "Remove " + (s.name || s.code) : (s.name || s.code) + " 목록에서 빼기");
       del.onclick = () => { list.splice(i, 1); save(list); render(); };
-      links.append(link("https://finance.naver.com/item/main.naver?code=" + s.code, "네이버"),
-        link("https://finance.yahoo.com/quote/" + s.code + "." + s.mkt, "야후"),
-        link("https://www.tradingview.com/symbols/KRX-" + s.code + "/", "트레이딩뷰"), del);
+      links.append(link("https://finance.naver.com/item/main.naver?code=" + s.code, L1),
+        link("https://finance.yahoo.com/quote/" + s.code + "." + s.mkt, L2),
+        link("https://www.tradingview.com/symbols/KRX-" + s.code + "/", L3), del);
       tr.append(name, links);
       return tr;
     }));
