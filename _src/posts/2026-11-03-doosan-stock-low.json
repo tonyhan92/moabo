@@ -1,0 +1,28 @@
+{
+ "date": "2026-11-03",
+ "section": "market",
+ "sources": [
+  [
+   "한국경제",
+   "https://www.hankyung.com/article/2026110336751"
+  ]
+ ],
+ "ko": {
+  "tag": "원전",
+  "title": "두산에너빌리티, 체코 악재에 52주 최저가",
+  "dek": "11월 3일 두산에너빌리티는 6.28% 내린 5만2200원에 마감했고 장중 52주 최저가 5만1700원까지 밀렸다. 5월 고점 13만9200원과 비교하면 60% 넘게 빠진 값이다. 체코 시공 협상 결렬과 미국 뉴스케일 SMR 사업 지연, 네팔 수력발전소 손실 미확정이 겹쳤다.",
+  "body": [
+   "증권가 평균 목표주가도 한 달 사이 약 22% 내려갔다. 반면 주기기 공급계약은 유지되고 수주잔고는 사상 최대라는 점을 들어 낙폭이 지나치다는 의견도 나왔다. 모아보는 매수나 매도를 권하지 않는다."
+  ],
+  "view": ""
+ },
+ "en": {
+  "tag": "Nuclear",
+  "title": "Doosan Enerbility hits a 52-week low on Czech setback",
+  "dek": "On Nov 3 Doosan Enerbility fell 6.28% to 52,200 won, touching a 52-week low of 51,700 intraday, more than 60% below May's peak of 139,200. The Czech construction breakdown, delays at NuScale's US SMR project and an unsettled loss at a Nepal hydro site weighed on it.",
+  "body": [
+   "Average broker targets fell about 22% in a month. Others argued the drop was overdone since the component contracts survive and the backlog is a record. moabo does not recommend buying or selling."
+  ],
+  "view": ""
+ }
+}

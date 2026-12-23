@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-01",
+ "section": "industry",
+ "sources": [
+  [
+   "아시아타임즈",
+   "https://www.asiatime.co.kr/article/20261201500131"
+  ]
+ ],
+ "ko": {
+  "tag": "조선",
+  "title": "삼성중공업, 12월 첫날 LNG선·셔틀탱커 2척 5354억원 계약",
+  "dek": "삼성중공업이 오세아니아 선주에게서 LNG운반선 1척, 유럽 선주에게서 셔틀탱커 1척을 받았다. 두 척을 합친 금액은 5354억원이다. 이로써 올해 누적 수주는 51척, 131억 달러가 됐고 연간 목표 139억 달러까지 8억 달러가량 남았다.",
+  "body": [
+   "셔틀탱커는 바다 위 생산설비에서 원유를 받아 육지로 나르는 배다. 해상에서 위치를 잡고 버티는 장비가 들어가 일반 유조선보다 값이 높다."
+  ],
+  "view": "셔틀탱커에는 동적위치제어(DP) 시스템과 선수 적하 장치가 들어가서 시운전 때 확인할 항목이 일반 탱커보다 훨씬 많다."
+ },
+ "en": {
+  "tag": "Shipbuilding",
+  "title": "Samsung Heavy opens December with an LNG carrier and a shuttle tanker worth 535.4 billion won",
+  "dek": "Samsung Heavy won one LNG carrier from an Oceania owner and one shuttle tanker from a European owner, together worth 535.4 billion won. That brings its year to 51 ships and $13.1 billion, about $800 million short of its $13.9 billion target.",
+  "body": [
+   "Shuttle tankers load crude from offshore production units and carry it ashore. They need equipment to hold position at sea, which makes them pricier than ordinary tankers."
+  ],
+  "view": "Shuttle tankers carry dynamic positioning (DP) systems and bow loading gear, so sea trials have far more items to verify than a standard tanker."
+ }
+}

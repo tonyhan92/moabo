@@ -1,0 +1,30 @@
+{
+ "date": "2026-11-17",
+ "section": "industry",
+ "sources": [
+  [
+   "폴리뉴스",
+   "https://www.polinews.co.kr/news/articleView.html?idxno=748578"
+  ]
+ ],
+ "ko": {
+  "tag": "조선",
+  "title": "조선산업 특별법 49개 조문에 '협력업체'는 한 번도 안 나온다",
+  "dek": "여야 의원 11명이 10월 14일 함께 낸 조선산업 특별법안은 5년 단위 기본계획, 첨단미래조선기금 신설, 중소조선사 선수금환급보증(RG) 우선 지원을 담았다. RG 지원은 정책금융기관이 반드시 해야 하는 의무로 썼지만, 근로자 처우 개선은 장관 재량에 그쳤다. 조문 어디에도 협력업체, 하청, 임금이라는 단어는 없다.",
+  "body": [
+   "조선업 생산 인력 가운데 하청 비율이 63.9%로 전 산업 평균의 3.5배라는 지적이 올해 초 국회에서 나왔다. 용접, 배관, 전기 같은 숙련 공정은 사람을 새로 뽑아도 바로 현장에 넣기 어렵다.",
+   "새 기금은 스마트야드 투자, 보증, 공급망 지원에 쓰도록 했고 인력 양성과 처우 개선은 용도에서 빠졌다. 국회 심사에서 원·하청 구조를 다룰지가 남은 쟁점이다."
+  ],
+  "view": "수주가 늘어도 인도 일정을 실제로 정하는 건 용접사와 배관공 숫자다. 협력사 숙련공이 빠지면 용접 재작업률과 검사 대기 시간부터 늘어난다."
+ },
+ "en": {
+  "tag": "Shipbuilding",
+  "title": "Korea's shipbuilding bill has 49 articles and none mention subcontractors",
+  "dek": "A shipbuilding act tabled by 11 lawmakers from both parties on Oct 14 sets five-year master plans, a new advanced shipbuilding fund and priority refund guarantees for small yards. Refund guarantee support is written as an obligation for state lenders, while better pay and conditions for workers is left to the minister's discretion. The words subcontractor and wages appear nowhere.",
+  "body": [
+   "Subcontracted workers make up 63.9% of the shipbuilding workforce, 3.5 times the all-industry average, according to a lawmaker earlier this year. Skilled trades like welding, piping and electrical cannot be filled quickly with new hires.",
+   "The new fund pays for smart-yard investment, guarantees and supply chains, not training or working conditions. Whether the bill's review addresses the prime-subcontractor structure is the open question."
+  ],
+  "view": "Order books do not set delivery dates; the number of welders and pipefitters does. When skilled subcontractor staff leave, weld rework and inspection waiting times rise first."
+ }
+}

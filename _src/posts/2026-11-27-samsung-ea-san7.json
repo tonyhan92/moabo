@@ -1,0 +1,30 @@
+{
+ "date": "2026-11-27",
+ "section": "industry",
+ "sources": [
+  [
+   "머니투데이",
+   "https://www.mt.co.kr/estate/2026/11/27/2026111714374168057"
+  ]
+ ],
+ "ko": {
+  "tag": "플랜트",
+  "title": "삼성E&A, 사우디 주베일 요소비료 플랜트 4.7조원 단독 수행",
+  "dek": "삼성E&A가 사빅 비료 자회사에서 받은 SAN-7은 요소비료를 하루 7700톤 생산하는 공장이다. 원료인 천연가스에서 하루 3500톤의 암모니아를 뽑고, 연소 배가스에서 붙잡은 이산화탄소를 요소 합성 원료로 되돌린다. 계약액은 약 35억 달러(4조7000억원)이고 2030년 준공이 목표다.",
+  "body": [
+   "EPC 전 과정을 삼성E&A 단독으로 수행한다. 공장에서 미리 만든 모듈을 옮겨 와 조립하는 방식과 자동화 기술이 들어간다.",
+   "이번 건을 합친 삼성E&A의 올해 9월까지 수주는 17조1000억원이다. 연초에 잡았던 12조원은 이미 넘었고, 회사는 한 해 수주 전망치를 19조원으로 고쳤다."
+  ],
+  "view": "모듈 공법은 현장 용접을 줄여 주지만, 그만큼 모듈 야드의 치수 관리와 해상 운송 뒤 변형 확인이 품질을 좌우한다."
+ },
+ "en": {
+  "tag": "Plant",
+  "title": "Samsung E&A takes sole charge of a 4.7 trillion won urea plant in Jubail, Saudi Arabia",
+  "dek": "SAN-7, awarded by SABIC's fertilizer arm, will produce 7,700 tonnes of urea a day. It makes 3,500 tonnes of ammonia a day from natural gas and feeds CO2 captured from flue gas back into urea synthesis. The contract is worth about $3.5 billion (4.7 trillion won), with completion targeted for 2030.",
+  "body": [
+   "Samsung E&A handles the full EPC scope alone and plans to use prefabricated modules and automation.",
+   "With this deal its orders through September reached 17.1 trillion won, past its 12 trillion won target for the year. The company raised its full-year order outlook to 19 trillion won."
+  ],
+  "view": "Modular construction cuts field welding, but dimensional control in the module yard and distortion checks after sea transport then decide quality."
+ }
+}

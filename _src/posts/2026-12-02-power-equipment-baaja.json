@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-02",
+ "section": "market",
+ "sources": [
+  [
+   "핀포인트뉴스",
+   "https://www.pinpointnews.co.kr/news/articleViewAmp.html?idxno=510490"
+  ]
+ ],
+ "ko": {
+  "tag": "전력기기",
+  "title": "미 하원 인허가 간소화 법안 통과, 전력기기주 일제히 올라",
+  "dek": "미국 하원이 에너지 인프라 인허가를 줄이는 BAAJA 법안을 찬성 249, 반대 176으로 통과시켰다. 다음 날인 2일 국내 시장에서 LS ELECTRIC은 7.36%, 효성중공업은 6.60%, LS는 12.37% 올랐고 선도전기는 상한가로 마감했다. 법안은 아직 상원 절차가 남아 있다.",
+  "body": [
+   "송전망 사업은 인허가와 지역 간 비용 분담 때문에 착공까지 오래 걸리는 경우가 많다. 이 절차가 짧아지면 초고압 변압기와 차단기 발주 시점도 앞당겨질 수 있다는 기대가 주가에 반영됐다.",
+   "짧은 기간 크게 오른 중소형주는 미국 매출 비중과 생산 능력이 회사마다 크게 다르다는 점도 함께 지적됐다."
+  ],
+  "view": "초고압 변압기는 주문에서 공장 시험(FAT)까지 1년 넘게 걸리는 품목이다. 인허가가 빨라져도 실제 출하량은 각 공장의 시험 설비와 생산 능력이 정한다."
+ },
+ "en": {
+  "tag": "Power",
+  "title": "US House passes a permitting bill and Korean power equipment stocks jump",
+  "dek": "The US House passed BAAJA, a bill to speed up permits for energy infrastructure, 249 to 176. On Dec 2 in Seoul, LS ELECTRIC rose 7.36%, Hyosung Heavy Industries 6.60% and LS 12.37%, while Seondo Electric hit the daily limit. The bill still has to pass the Senate.",
+  "body": [
+   "Transmission projects often take years to start because of permits and cost allocation between regions. Faster permitting could pull forward orders for extra-high-voltage transformers and breakers.",
+   "Small caps that jumped the most differ widely in US sales exposure and production capacity."
+  ],
+  "view": "An extra-high-voltage transformer takes over a year from order to factory acceptance test. Faster permits do not change how many units each plant's test bays can actually ship."
+ }
+}

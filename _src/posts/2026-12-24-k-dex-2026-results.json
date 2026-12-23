@@ -1,0 +1,31 @@
+{
+ "date": "2026-12-24",
+ "rank": 2,
+ "section": "industry",
+ "sources": [
+  [
+   "뉴스핌",
+   "https://www.newspim.com/news/view/20261211001096"
+  ]
+ ],
+ "ko": {
+  "tag": "방산",
+  "title": "K-DEX 2026 결산, 상담 6조원에 현장 계약은 47억원",
+  "dek": "육군 분야 방산전시회 K-DEX 2026이 12월 11일 일산 킨텍스에서 끝났다. 조직위원회 집계로 나흘 동안 상담 372건, 6조원이 오갔고 양해각서(MOU) 6건이 나왔다. 현장에서 맺은 계약은 47억원이다.",
+  "body": [
+   "따로 열리던 KADEX와 DX KOREA를 올해 처음 합친 행사다. 27개국 581개 기업이 참가했고 45개국 공식대표단이 찾았다.",
+   "한화에어로스페이스는 프랑스 사프란 E&D, MBDA 프랑스와 장거리 정밀타격 분야에서 손잡기로 했다. 한화시스템은 이탈리아 레오나르도와 레이저 무기, LIG D&A는 미국 에피루스와 고출력마이크로파 드론 대응을 두고 MOU를 맺었다. 현대로템과 KAI는 각각 무인체계 AI와 AI 반도체 협력을 발표했다."
+  ],
+  "view": "전시회 상담액은 구매 의향을 모은 숫자라 수주잔고와는 다르다. 이번 MOU 상대는 완제품을 살 나라보다 레이저, 마이크로파, AI 반도체 같은 부품과 기술 회사가 많았다."
+ },
+ "en": {
+  "tag": "Defense",
+  "title": "K-DEX 2026 ends with 6 trillion won in talks and 4.7 billion in signed deals",
+  "dek": "K-DEX 2026, Korea's ground forces defense show, closed at KINTEX on Dec 11. Organizers counted 372 meetings worth 6 trillion won over four days and six memorandums of understanding. Contracts signed on site came to 4.7 billion won.",
+  "body": [
+   "The show merged two separate events, KADEX and DX KOREA, for the first time. It drew 581 companies from 27 countries and official delegations from 45.",
+   "Hanwha Aerospace agreed to work with Safran E&D and MBDA France on long-range precision strike. Hanwha Systems signed an MOU with Italy's Leonardo on laser weapons, and LIG D&A one with US firm Epirus on high-power microwave defense against drones. Hyundai Rotem and KAI announced tie-ups on AI for unmanned systems and AI chips."
+  ],
+  "view": "Meeting totals at a trade show add up buyer interest and are not backlog. Most partners in these MOUs supply technology such as lasers, microwaves and AI chips and are not buyers of finished weapons."
+ }
+}

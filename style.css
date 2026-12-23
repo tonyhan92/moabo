@@ -1,6 +1,6 @@
 /* moabo: light finance-app layout. Gray canvas, flat white sections, one blue + the orange valve dot.
    One family only: Pretendard (800 for headings, 400-600 for text). Mobile first; tab bar under 760px. */
-:root{--bg:#f2f4f6;--card:#fff;--ink:#191f28;--sub:#6b7684;--line:#e5e8eb;--blue:#3182f6;--blue-soft:#e8f3ff;--orange:#e8590c;--orange-soft:#fff1e8;
+:root{--bg:#f2f4f6;--card:#fff;--ink:#191f28;--sub:#5b6573;--line:#e5e8eb;--blue:#1b64da;--blue-soft:#e8f3ff;--orange:#b8430a;--orange-soft:#fff1e8;
   --up:#f04452;--down:#3182f6;--r:16px;--f:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
 @media (prefers-color-scheme:dark){:root{--bg:#101318;--card:#1b1f26;--ink:#eceef1;--sub:#9aa4b2;--line:#2b313a;--blue:#4c9aff;--blue-soft:#1b2a40;--orange:#ff8a4c;--orange-soft:#33231a;--up:#ff6b78;--down:#4c9aff}}
 *{box-sizing:border-box}
@@ -51,8 +51,8 @@ small{font-weight:400;color:var(--sub)}
 .meta{display:flex;gap:.6rem;align-items:center;margin:0 0 .5rem;font-size:.82rem;color:var(--sub);font-variant-numeric:tabular-nums}
 
 .lead h2{font-size:clamp(1.45rem,5.2vw,2.1rem);line-height:1.3;margin:.2rem 0 .8rem}
-.lead h2 a,.rows h3 a{color:var(--ink);text-decoration:none}
-.lead h2 a:hover,.rows h3 a:hover{text-decoration:underline}
+.lead h2 a,.rows h2 a,.rows h3 a{color:var(--ink);text-decoration:none}
+.lead h2 a:hover,.rows h2 a:hover,.rows h3 a:hover{text-decoration:underline}
 .dek{font-size:1.05rem;color:var(--ink);margin:0 0 1rem}
 
 .view{margin:1rem 0;padding:.8rem 1rem;border-radius:12px;background:var(--blue-soft);font-size:.95rem}
@@ -113,3 +113,20 @@ figure{margin:0}figcaption{font-size:.84rem;color:var(--sub);margin-top:.3rem}
 .rows .ad-row{display:block;padding:16px 0;border-top:1px solid var(--line)}
 footer{margin-top:40px;padding-bottom:40px;font-size:.8rem;color:var(--sub)}
 footer p{margin:.3rem 0}footer a{color:var(--sub)}
+
+/* home heading, topic links, breadcrumbs */
+.mast h1{margin:0;font-size:1.05rem;letter-spacing:-.02em;color:var(--ink)}
+.mast{align-items:baseline}
+@media (max-width:759px){.mast p:last-child{display:block}}
+.topics{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+.topics a{display:inline-flex;align-items:center;min-height:40px;gap:.35rem;padding:.3rem .8rem;border-radius:10px;background:var(--card);color:var(--ink);font-size:.88rem;font-weight:600;text-decoration:none}
+.topics a:hover{background:var(--blue-soft)}
+.intro{max-width:760px;margin:.6rem 0 1rem;color:var(--sub)}
+.crumbs{margin:0 0 .8rem;font-size:.84rem;color:var(--sub)}.crumbs a{color:var(--sub)}
+.related{max-width:760px;margin-top:16px}
+.more{margin:.4rem 0 0;font-size:.9rem;font-weight:600}
+.top nav a[aria-current],.tabs a[aria-current]{color:var(--ink)}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:8px;z-index:40;padding:.5rem .8rem;background:var(--card)}
+@media (max-width:759px){.wrap>.block{margin-left:-16px;margin-right:-16px}}
+.rows h2{font-size:1.03rem;line-height:1.45;margin:0 0 .3rem}
+@media (max-width:759px){.ad-top{padding:0 16px}.col-main .ad-top{margin-left:0;margin-right:0}}

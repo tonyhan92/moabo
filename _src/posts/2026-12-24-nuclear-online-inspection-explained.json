@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-24",
+ "rank": 8,
+ "section": "industry",
+ "sources": [
+  [
+   "에너지데일리",
+   "https://www.energydaily.co.kr/news/articleView.html?idxno=202050"
+  ],
+  [
+   "이지경제",
+   "https://www.ezyeconomy.com/news/articleView.html?idxno=236314"
+  ],
+  [
+   "연합뉴스",
+   "https://www.yna.co.kr/view/AKR20261203045900017"
+  ]
+ ],
+ "ko": {
+  "tag": "원전",
+  "title": "원전 상시검사란? 2027년 1월부터 바뀌는 정기검사 정리",
+  "dek": "상시검사는 원전을 세워 두고 하던 정기검사를 운전 중에도 할 수 있게 한 제도다. 원자력안전위원회가 2027년 1월 1일 시행을 목표로 원자력안전법 시행규칙을 고치고 있고, 새울 2호기에서 먼저 시험해 왔다. 아래 내용은 8월에 입법예고된 개정안을 기준으로 정리했다.",
+  "body": [
+   "## 무엇이 달라지나",
+   "지금까지 정기검사는 연료를 바꾸고 설비를 정비하는 계획예방정비 기간에 몰려 있었다. 앞으로는 원전이 돌고 있는지와 관계없이 연초부터 연말까지 필요한 때에 검사할 수 있다.",
+   "## 사업자가 새로 해야 할 일",
+   "안전성능지표와 주요 변수의 추이를 신청서와 함께 내야 한다. 원자로안전과 방사선안전 관련 성능지표는 분기가 끝나고 한 달 안에 보고한다. 관리할 설비를 고르고 성능 기준을 정하는 정비 효과성 관리계획도 세워야 한다.",
+   "## 줄어드는 일",
+   "같은 부지에서 최종안전성분석보고서(FSAR)를 함께 쓰는 호기들은 정기검사 신청서를 하나로 묶어 낼 수 있다.",
+   "## 일정과 예산",
+   "새 제도에 따른 첫 신청서 기한은 2026년 12월 1일이었다. 이미 정기검사가 진행 중인 원전에는 경과규정을 적용한다. 원안위의 내년 정기검사 예산은 77억원으로 올해보다 25억원 늘었다."
+  ],
+  "view": "시범 적용에서 사업자 업무는 약 10% 늘 것으로 나왔다. 정비 기간에 몰리던 검사 대응이 연중으로 퍼지는 만큼 운전 중 접근할 수 있는 설비와 세워야만 볼 수 있는 설비를 미리 나눠 두는 일이 먼저다."
+ },
+ "en": {
+  "tag": "Nuclear",
+  "title": "Korea's year-round nuclear inspections, explained: what changes in January 2027",
+  "dek": "Korea will let periodic reactor inspections take place while plants are running, not only during shutdowns. The Nuclear Safety and Security Commission is revising the enforcement rules of the Nuclear Safety Act with a start date of Jan 1, 2027, after a trial at Saeul Unit 2. This summary follows the draft published in August.",
+  "body": [
+   "## What changes",
+   "Until now, periodic inspections were packed into planned outages for refuelling and maintenance. Under the new rules, inspectors can work at any point from the start to the end of the year, whether or not the reactor is running.",
+   "## What operators must add",
+   "Applications must include trends in safety performance indicators and key variables. Reactor and radiation safety indicators have to be reported within a month of each quarter's end. Operators also need a maintenance effectiveness plan that selects equipment and sets performance criteria.",
+   "## What gets simpler",
+   "Units on the same site that share a final safety analysis report can be covered by a single application.",
+   "## Timing and budget",
+   "The first applications under the new system were due on Dec 1, 2026. Plants already in the middle of an inspection follow transitional rules. The regulator's inspection budget for 2027 is 7.7 billion won, up 2.5 billion."
+  ],
+  "view": "The trial suggested about 10% more work for operators. With inspection support spread over the year, the first job is to sort equipment that can be reached during operation from equipment that needs a shutdown."
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "date": "2026-12-01",
+ "section": "industry",
+ "sources": [
+  [
+   "이지경제",
+   "https://www.ezyeconomy.com/news/articleView.html?idxno=242397"
+  ],
+  [
+   "아시아타임즈",
+   "https://www.asiatime.co.kr/article/20261201500131"
+  ]
+ ],
+ "ko": {
+  "tag": "조선",
+  "title": "조선 3사 올해 수주 437억 달러, 회사마다 주력 선종은 달랐다",
+  "dek": "세 조선사(HD한국조선해양, 삼성중공업, 한화오션)가 올해 받아 둔 일감은 437억7000만 달러어치로, 셋 다 지난해 실적을 넘겼다. 목표 대비로는 HD와 삼성이 나란히 94%대다. 잘 팔린 배는 회사별로 달라서 HD는 LPG·암모니아 같은 가스선을, 삼성은 LNG선을, 한화오션은 30만톤급 대형 유조선(VLCC)을 많이 받았다.",
+  "body": [
+   "삼성 상선 쪽은 목표를 50% 넘게 초과했지만 해양 쪽은 FLNG 2기에 그쳐 절반을 겨우 넘겼다. 연말 숫자는 미국 Delfin 2호기, 캐나다 Western LNG 두 FLNG 사업의 본계약에 달렸다.",
+   "한화오션은 올해 수주한 46척 가운데 절반 이상이 VLCC다. 산업연구원은 비싸게 받은 배의 인도가 늘면서 내년 조선 수출이 417억 달러대로 늘 것으로 봤다."
+  ],
+  "view": "가스선이 한꺼번에 몰리면 저온용 강재와 화물창 단열재, 카고 펌프 납기가 먼저 빠듯해진다. 기자재 협력사 공장 검사 일정이 내년 상반기에 몰릴 수 있다."
+ },
+ "en": {
+  "tag": "Shipbuilding",
+  "title": "Korea's big three shipbuilders book $43.8 billion this year, each leaning on a different ship type",
+  "dek": "Orders at HD Korea Shipbuilding & Offshore Engineering, Samsung Heavy and Hanwha Ocean add up to $43.77 billion, and all three are ahead of last year. HD and Samsung are each at about 94% of their annual targets. HD won mostly LPG and ammonia gas carriers, Samsung mostly LNG carriers, and Hanwha Ocean mostly very large crude carriers.",
+  "body": [
+   "Samsung beat its merchant ship target by more than 50%, but offshore stopped at two FLNG units, just over half its goal. Final contracts for Delfin's second FLNG in the US and Western LNG in Canada could decide its year-end number.",
+   "More than half of Hanwha Ocean's 46 ships this year are VLCCs. The Korea Institute for Industrial Economics and Trade expects ship exports to rise to about $41.8 billion next year as high-priced ships are delivered."
+  ],
+  "view": "When gas carriers bunch up, low-temperature steel, cargo tank insulation and cargo pumps get tight first. Expect supplier factory inspections to crowd into the first half of next year."
+ }
+}

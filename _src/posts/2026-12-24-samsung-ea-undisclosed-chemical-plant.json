@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-24",
+ "rank": 3,
+ "section": "industry",
+ "sources": [
+  [
+   "토요경제",
+   "https://sateconomy.co.kr/news/view/1065596248568295"
+  ],
+  [
+   "글로벌이코노믹",
+   "https://www.g-enews.com/article/Economy/2026/12/20261222134532623883d402397f_1"
+  ]
+ ],
+ "ko": {
+  "tag": "플랜트",
+  "title": "삼성E&A 3.6조원 화공플랜트 본계약, 발주처는 내년 5월까지 비공개",
+  "dek": "삼성E&A가 12월 2일 3조6376억원짜리 해외 화공플랜트 본계약을 맺었다. 지난해 매출의 40.29%에 해당한다. 2월 말 낙찰통지서를 받고 약 9개월 만인데, 발주처와 사업명, 지역은 발주처 요청으로 내년 5월까지 공개하지 않는다.",
+  "body": [
+   "계약기간은 2026년 3월 29일부터 2032년 3월 31일까지다. 계약금과 선급금이 있고, 공사가 진행된 만큼 대금을 청구한다. 금액은 약 25억600만 달러와 2억2100만 유로로 나뉘어 있다.",
+   "삼성E&A의 3분기까지 누적 수주는 17조1000억원이다. 회사는 올해 수주 전망을 12조원에서 19조원으로 올려 잡았다."
+  ],
+  "view": "계약기간 시작일이 본계약보다 여덟 달 앞선 3월 29일이다. 낙찰통지서를 근거로 설계나 초기 업무를 먼저 시작했을 가능성이 있다. 달러와 유로가 섞인 계약은 유럽산 기자재 비중을 짐작하게 하지만 회사가 밝힌 내용은 아니다."
+ },
+ "en": {
+  "tag": "Plant",
+  "title": "Samsung E&A signs 3.6 trillion won chemical plant deal, client unnamed until May",
+  "dek": "Samsung E&A signed the final contract for an overseas chemical plant worth 3.6376 trillion won on Dec 2, equal to 40.29% of last year's revenue. It came about nine months after the letter of award in late February. At the client's request, the client, project name and location stay undisclosed until May 2027.",
+  "body": [
+   "The contract runs from March 29, 2026 to March 31, 2032. It includes a down payment and advance payment, with billing tied to progress. The price is split into about $2.506 billion and 221 million euros.",
+   "Samsung E&A had won 17.1 trillion won of orders by the end of September. It has raised its full-year forecast from 12 trillion won to 19 trillion."
+  ],
+  "view": "The contract period starts on March 29, eight months before the final signing, so design or early work may have begun under the letter of award. The dollar and euro split hints at European equipment, though the company has not said so."
+ }
+}

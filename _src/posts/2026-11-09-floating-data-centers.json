@@ -1,0 +1,30 @@
+{
+ "date": "2026-11-09",
+ "section": "industry",
+ "sources": [
+  [
+   "뉴시스",
+   "https://mobile.newsis.com/view/NISX20261108_0003859428"
+  ]
+ ],
+ "ko": {
+  "tag": "조선",
+  "title": "조선 3사, 바다 위 AI 데이터센터 경쟁…설계 승인부터 쌓는 중",
+  "dek": "육지에 데이터센터를 지을 전력과 땅이 모자라자 국내 조선사들이 배처럼 띄우는 데이터센터(FDC)를 내놓고 있다. 한화오션은 60MW급 개념설계로 9월 미국선급(ABS) 기본승인을 받았고, 삼성중공업은 50MW와 200MW급 설계에 ABS와 영국선급 승인을 확보했다. HD현대는 데이터센터 옆에 붙일 100MW급 바지선 발전설비 쪽으로 들어갔다.",
+  "body": [
+   "삼성중공업은 미국 개발사 무스테리안(M3)과 50MW급 2기 공급을 논의 중이며 2028년 2분기 가동이 목표다. 한화오션은 ABB와 LNG 엔진 출력을 안정적으로 묶는 전력·제어 기술을 내년 5월까지 함께 만든다.",
+   "HD현대중공업은 발전용 4행정 중속 엔진 생산능력을 연 3.0GW에서 2030년 7.2GW로 늘릴 계획이다. 기본승인은 개념 단계 검토여서 실제 건조 계약과는 아직 거리가 있다."
+  ],
+  "view": "해상 데이터센터는 서버보다 냉각수 계통과 선체 동요가 더 까다로운 설계 조건이다. 서버 랙의 진동 기준을 선급 규칙에 어떻게 넣을지가 다음 관문이다."
+ },
+ "en": {
+  "tag": "Shipbuilding",
+  "title": "Korea's shipbuilders race to put AI data centers at sea",
+  "dek": "With land, power and permits short for onshore data centers, Korean yards are pitching floating data centers. Hanwha Ocean's 60 MW concept got approval in principle from ABS in September, and Samsung Heavy holds ABS and Lloyd's Register approvals for 50 MW and 200 MW designs. HD Hyundai is going after 100 MW barge-mounted power plants to sit beside data centers.",
+  "body": [
+   "Samsung Heavy is discussing two 50 MW units with US developer Mousterian (M3), targeting operation in Q2 2028. Hanwha Ocean and ABB are developing power and control systems to stabilize LNG engine output by May next year.",
+   "HD Hyundai Heavy plans to lift four-stroke medium-speed engine capacity from 3.0 GW a year to 7.2 GW by 2030. Approval in principle is a concept-stage review and still far from a construction contract."
+  ],
+  "view": "Cooling water systems and hull motion are harder design conditions than the servers themselves. The next hurdle is writing server rack vibration limits into class rules."
+ }
+}

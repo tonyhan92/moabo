@@ -1,0 +1,30 @@
+{
+ "date": "2026-11-19",
+ "section": "industry",
+ "sources": [
+  [
+   "해사신문",
+   "http://www.haesanews.com/news/articleView.html?idxno=152985"
+  ]
+ ],
+ "ko": {
+  "tag": "해양",
+  "title": "한화오션, 캐나다 카나타와 연 1200만톤 FLNG 기본합의",
+  "dek": "한화오션이 캐나다 개발사 카나타 클린파워와 브리티시컬럼비아주 프린스루퍼트 인근 FLNG 사업 기본합의서(HOA)를 맺었다. 바다 위에서 가스를 액화해 아시아로 보내는 사업으로, 생산능력은 연 최대 1200만톤, 전체 사업비는 약 157억 달러(21조원)로 추산된다. 첫 수출 목표는 2032년이다.",
+  "body": [
+   "157억 달러는 설비와 부대 인프라를 다 합친 사업비여서 한화오션이 받을 금액과는 다르다. 부지, 가스 공급 계약, 환경 인허가, 자금 조달이 아직 남아 있다.",
+   "이 사업은 한화오션이 캐나다 잠수함 입찰 때 현지 산업협력 카드로 내놨던 것이다. 캐나다는 7월 독일 TKMS를 잠수함 우선협상자로 골랐다."
+  ],
+  "view": "HOA는 본계약 전 단계라 설계 범위가 자주 바뀐다. FLNG는 상부 액화 모듈 무게가 선체 설계를 좌우하니 기본설계(FEED) 확정 시점을 먼저 봐야 한다."
+ },
+ "en": {
+  "tag": "Offshore",
+  "title": "Hanwha Ocean signs heads of agreement for a 12 Mtpa floating LNG project in Canada",
+  "dek": "Hanwha Ocean signed a heads of agreement with developer Kanata Clean Power for an FLNG export project near Prince Rupert, British Columbia. It would liquefy gas offshore for Asian buyers, with capacity of up to 12 million tonnes a year and a total project cost estimated at $15.7 billion. First exports are targeted for 2032.",
+  "body": [
+   "The $15.7 billion covers the whole project including infrastructure, not Hanwha Ocean's order. Site selection, gas supply deals, environmental permits and financing are still open.",
+   "Hanwha had offered this project as industrial cooperation during Canada's submarine competition. Canada picked Germany's TKMS as preferred bidder in July."
+  ],
+  "view": "A heads of agreement comes before scope is frozen. On an FLNG, topside liquefaction module weight drives hull design, so watch when FEED is fixed."
+ }
+}

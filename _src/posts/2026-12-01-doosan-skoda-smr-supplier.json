@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-01",
+ "section": "industry",
+ "sources": [
+  [
+   "핀포인트뉴스",
+   "https://www.pinpointnews.co.kr/news/articleViewAmp.html?idxno=509695"
+  ]
+ ],
+ "ko": {
+  "tag": "원전",
+  "title": "GE버노바히타치 SMR 납품 자격, 두산 체코 자회사가 얻었다",
+  "dek": "체코 플젠에 공장을 둔 두산스코다파워(두산에너빌리티 자회사)가 BWRX-300 공급사 심사를 통과했다. BWRX-300은 GE버노바와 히타치 합작사가 만든 300MW급 SMR이다. 4월에 협약만 맺었던 단계에서 기자재 제작 계약 후보로 한 칸 올라섰고, 회사는 소재 선구매용 선급금이 들어가는 예약계약을 12월 중순쯤 맺을 것으로 본다.",
+  "body": [
+   "같은 공급사 그룹에 먼저 들어간 BWXT 캐나다 법인은 자격을 얻고 약 9개월 뒤 원자로 압력용기 제작 계약을 따냈다. 두산스코다파워가 공급할 품목과 호기, 금액은 아직 공개되지 않았다.",
+   "이 회사는 올해 두코바니 새 원전에 들어갈 증기터빈 계약도 땄다. 9월 말 기준 일감은 약 1조원어치로 1년 새 31%가량 불었다."
+  ],
+  "view": "원전 기자재 공급사 심사는 보통 ASME NQA-1 같은 품질보증 기준으로 본다. 제작 계약 전까지 할 일은 소재 추적성과 시험 성적서 체계를 발주처 요구에 맞추는 작업이 대부분이다."
+ },
+ "en": {
+  "tag": "Nuclear",
+  "title": "Doosan's Czech unit qualifies as a supplier for GE Vernova Hitachi's SMR",
+  "dek": "Doosan Skoda Power, Doosan Enerbility's subsidiary in Plzeň, passed supplier qualification for the BWRX-300, the 300 MW small modular reactor from GE Vernova and Hitachi's joint venture. It moves from an April cooperation agreement to being eligible for equipment manufacturing contracts. The company expects a reservation agreement with an advance payment for materials by mid-December.",
+  "body": [
+   "BWXT's Canadian arm, an earlier member of the same supplier group, won a reactor pressure vessel contract about nine months after qualifying. Doosan Skoda has not disclosed which items, units or amounts are involved.",
+   "The company also won the steam turbine contract for the new Dukovany units this year, and its order backlog rose about 31% to roughly 1 trillion won by the end of September."
+  ],
+  "view": "Nuclear supplier audits usually look at quality assurance against standards like ASME NQA-1. Before any manufacturing contract, most of the work is aligning material traceability and test records with the buyer's requirements."
+ }
+}

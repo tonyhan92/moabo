@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-02",
+ "section": "industry",
+ "sources": [
+  [
+   "스트레이트뉴스",
+   "https://www.straightnews.co.kr/news/articleViewAmp.html?idxno=316813"
+  ]
+ ],
+ "ko": {
+  "tag": "조선",
+  "title": "LPG 실어 나르는 배 주문, 국내 조선 3사에 작년의 7배",
+  "dek": "올해 HD한국조선해양, 삼성중공업, 한화오션이 받은 LPG 계열 운반선은 80척으로 작년 11척에서 크게 늘었다. 이 가운데 68척이 HD한국조선해양 몫이고, 암모니아선과 액화이산화탄소선도 LPG를 실을 수 있어 같이 셌다. 주문은 2월 말 중동 전쟁 이후 3월부터 몰리기 시작했다.",
+  "body": [
+   "중동산 LPG 공급이 흔들리자 아시아 나라들이 미국산을 더 사들였고, 바닷길이 길어진 만큼 배가 더 필요해졌다. 해운사 BW LPG 집계로 1~3분기 미국의 대형 LPG선 수출량은 1년 전보다 14% 늘었다.",
+   "메리츠증권은 미국산 LNG가 카타르산보다 열량이 6%가량 낮아, 수입국이 모자란 열량을 LPG로 채우면서 운반선 수요가 더 붙을 수 있다고 봤다. 업계는 그래도 주력은 LNG선이고 LPG선은 익숙한 선형을 여러 척 짓는 방식으로 받는다고 설명한다."
+  ],
+  "view": "같은 선형을 여러 척 이어서 지으면 용접 절차와 검사 기준이 한 번 자리 잡은 뒤로는 품질 편차가 확 줄어든다. 수주 척수보다 시리즈 길이를 보는 편이 생산 쪽에서는 더 의미 있다."
+ },
+ "en": {
+  "tag": "Shipbuilding",
+  "title": "LPG carrier orders at Korea's big three yards are seven times last year's",
+  "dek": "HD Korea Shipbuilding & Offshore Engineering, Samsung Heavy and Hanwha Ocean have won 80 LPG-type carriers this year, against 11 last year. HD took 68 of them; ammonia and liquefied CO2 carriers are counted too because they can also carry LPG. Orders started piling up in March, after the Middle East war began in late February.",
+  "body": [
+   "With Middle East LPG supply disrupted, Asian buyers bought more US cargoes, and longer voyages need more ships. Shipowner BW LPG says US exports on very large gas carriers rose 14% in the first three quarters.",
+   "Meritz Securities notes US LNG has about 6% lower heating value than Qatari LNG, so importers may blend in LPG, adding more carrier demand. The yards still say LNG carriers remain their main product."
+  ],
+  "view": "Building the same hull design in a long series lets welding procedures and inspection criteria settle in, and quality variation drops fast. Series length matters more to the shop floor than the order count."
+ }
+}

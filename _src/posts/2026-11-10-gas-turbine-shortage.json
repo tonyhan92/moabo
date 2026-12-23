@@ -1,0 +1,30 @@
+{
+ "date": "2026-11-10",
+ "section": "industry",
+ "sources": [
+  [
+   "글로벌이코노믹",
+   "https://www.g-enews.com/article/Global-Biz/2026/11/202611091737589144fda4f5ab74_1"
+  ]
+ ],
+ "ko": {
+  "tag": "발전",
+  "title": "가스터빈 주문 100GW 넘어, 미국 새 장비 납기 평균 6년",
+  "dek": "AI 데이터센터 전력 수요로 세계 가스터빈 주문이 100GW를 넘겼지만, 제조사들이 1년에 만들 수 있는 양은 60~70GW 수준이다(우드맥킨지 추정). 미국에서는 새 터빈을 받기까지 평균 6년이 걸리면서 중고 터빈과 항공 엔진을 고친 발전기까지 팔려 나간다. 새 터빈은 MW당 200만~250만 달러, 상태 좋은 중고는 150만~170만 달러 선이다.",
+  "body": [
+   "제프리스는 올해 미국 데이터센터용 터빈 수요를 17GW로 잡았고, 2028년까지 세 배 넘게 늘 수 있다고 봤다. 제조사들이 2028년까지 생산능력을 87GW로 늘려도 그해 수요 129GW에는 못 미친다는 계산이다.",
+   "중고·개조 장비는 정비 이력이 불분명하고 남은 수명을 가늠하기 어렵다는 지적도 나온다. 국내 가스터빈 제조사인 두산에너빌리티와 발전 기자재 협력사들에는 기회와 원가 부담이 같이 온다."
+  ],
+  "view": "중고 터빈은 로터와 고온부 부품의 잔여 수명 평가가 핵심이다. 정비 기록이 빈 장비는 비파괴검사와 금속 조직 검사로 다시 확인해야 하니 그 비용까지 값에 넣어 봐야 한다."
+ },
+ "en": {
+  "tag": "Power",
+  "title": "Gas turbine orders pass 100 GW; new units in the US now take six years",
+  "dek": "AI data center demand has pushed global gas turbine orders above 100 GW, while makers can build only 60 to 70 GW a year (Wood Mackenzie). New turbines in the US now take six years on average, so used turbines and power units converted from jet engines are selling too. New units cost $2.0 to 2.5 million per MW; good used ones $1.5 to 1.7 million.",
+  "body": [
+   "Jefferies puts this year's US data center turbine demand at 17 GW and sees it more than tripling by 2028. Even if makers expand to 87 GW by 2028, demand that year is estimated at 129 GW.",
+   "Used and converted units come with patchy maintenance records and uncertain remaining life. For Korea's turbine maker Doosan Enerbility and power equipment suppliers, the squeeze brings both opportunity and cost pressure."
+  ],
+  "view": "With a used turbine, remaining-life assessment of the rotor and hot-section parts is everything. Units without maintenance records need NDT and metallurgical checks again, and that cost belongs in the price."
+ }
+}

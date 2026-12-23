@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-24",
+ "rank": 7,
+ "section": "industry",
+ "sources": [
+  [
+   "지디넷코리아",
+   "https://zdnet.co.kr/view/?no=20261204175244"
+  ],
+  [
+   "아시아경제",
+   "https://view.asiae.co.kr/article/2026120415374276475"
+  ]
+ ],
+ "ko": {
+  "tag": "조선",
+  "title": "한국 조선 수주 26% 늘었는데 점유율은 14%로, 중국이 78%",
+  "dek": "클락슨리서치가 집계한 올해 1~11월 한국의 선박 수주는 1289만CGT(323척)로 1년 전보다 26% 늘었다. 그런데 점유율은 17.7%에서 14.1%로 내려갔다. 중국이 7093만CGT를 받아 94% 늘면서 점유율을 63.5%에서 77.8%로 끌어올렸기 때문이다.",
+  "body": [
+   "11월만 보면 세계 발주는 602만CGT로 올해 들어 가장 적었다. 한국은 83만CGT(24척), 중국은 488만CGT(187척)를 받았다.",
+   "신조선가지수는 11월 말 187.33으로 전달과 거의 같다. 배 종류별로는 갈린다. 1년 전과 비교해 초대형 유조선은 3.5% 올랐고, LNG운반선은 1.2%, 대형 컨테이너선은 10.2% 내렸다.",
+   "한국의 수주잔량은 3856만CGT로 1년 전보다 12.9% 많다. CGT는 배를 짓는 데 드는 작업량을 나타내는 단위라서 계약금액이나 이익까지 보여주지는 않는다."
+  ],
+  "view": "세계 발주는 1년 새 3361만CGT 늘었는데 중국 증가분만 3435만CGT다. 늘어난 몫을 중국이 사실상 다 가져갔다는 뜻이다. 한국은 일감이 줄어든 게 아니어서 당장의 공정 부하보다 다음 발주 주기의 가격 협상력이 문제다."
+ },
+ "en": {
+  "tag": "Shipbuilding",
+  "title": "Korean ship orders rise 26% but market share slips to 14% as China takes 78%",
+  "dek": "Korean yards won 12.89 million CGT (323 ships) from January to November, up 26% on the year, according to Clarksons Research. Their share still fell from 17.7% to 14.1%, because Chinese yards took 70.93 million CGT, up 94%, and lifted their share from 63.5% to 77.8%.",
+  "body": [
+   "November was the slowest month of the year, with 6.02 million CGT ordered worldwide. Korea won 0.83 million CGT (24 ships) and China 4.88 million (187 ships).",
+   "The newbuilding price index ended November at 187.33, almost unchanged on the month. Prices differ by ship type: against a year ago, very large crude carriers are up 3.5%, LNG carriers down 1.2% and large container ships down 10.2%.",
+   "Korea's order backlog is 38.56 million CGT, 12.9% more than a year ago. CGT measures the work needed to build a ship, so it does not show contract value or profit."
+  ],
+  "view": "World orders grew by 33.61 million CGT over the year and China's grew by 34.35 million, so China took in effect all of the growth. Korean yards are not short of work. The question is pricing power in the next ordering cycle."
+ }
+}

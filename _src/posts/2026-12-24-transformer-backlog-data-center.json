@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-24",
+ "rank": 6,
+ "section": "market",
+ "sources": [
+  [
+   "글로벌이코노믹",
+   "https://www.g-enews.com/article/World/2026/12/202612180710053053fbbec65dfb_1"
+  ],
+  [
+   "현대경제신문",
+   "http://www.finomy.com/news/articleView.html?idxno=268659"
+  ]
+ ],
+ "ko": {
+  "tag": "전력기기",
+  "title": "변압기 3사 수주잔고 37.9조원, 미국 데이터센터 공사 중단이 변수",
+  "dek": "효성중공업, HD현대일렉트릭, LS일렉트릭의 3분기 말 수주잔고를 합치면 약 37조8600억원이다. 이런 가운데 영국 AI 인프라 회사 엔스케일이 12월 9일 미국 웨스트버지니아주 데이터센터 공사를 멈췄다. 2GW 발전기가 들어갈 현장인데, 수요가 아니라 자금 조달이 막힌 탓이다.",
+  "body": [
+   "세 회사가 이 현장에 납품한다는 사실은 확인되지 않았다. 그래도 12월 11일 주가는 LS일렉트릭 6.91%, 효성중공업 6.26%, HD현대일렉트릭 4.13% 내렸다. 엔스케일은 내년 1분기에 자금을 마련해 공사를 다시 시작하겠다는 계획이다.",
+   "미국 전력망 운영기구 PJM의 독립 감시기구는 2026~2029년에 예상한 데이터센터 수요 가운데 42%(4017MW)가 취소되거나 미뤄졌다고 10월 보고했다.",
+   "증설은 계속된다. HD현대일렉트릭은 12월 15일 울산 발전기 공장과 초고압 변압기 공장 등에 5919억원을 투자한다고 발표했다. 효성중공업은 미국 멤피스 공장을, LS일렉트릭은 유타 공장을 넓히고 있다."
+  ],
+  "view": "잔고를 볼 때는 발주처를 나눠 봐야 한다. 전력회사 물량은 송전망 교체 계획에 묶여 있고, 데이터센터 물량은 시행사의 자금 사정에 따라 납기가 밀릴 수 있다. LS일렉트릭 유타 공장은 내년 초 가동, HD현대일렉트릭 울산 신공장은 2029년 완공이 목표다."
+ },
+ "en": {
+  "tag": "Power",
+  "title": "Korean transformer makers hold 37.9 trillion won in orders as a US data center stalls",
+  "dek": "Hyosung Heavy, HD Hyundai Electric and LS Electric had a combined backlog of about 37.86 trillion won at the end of September. On Dec 9, British AI infrastructure firm Nscale stopped work on a data center campus in West Virginia that was due to receive 2 GW of generators. The problem was financing, not demand.",
+  "body": [
+   "There is no confirmation that any of the three supplies the site. Their shares still fell on Dec 11: LS Electric by 6.91%, Hyosung Heavy by 6.26% and HD Hyundai Electric by 4.13%. Nscale aims to close funding and restart in the first quarter.",
+   "The independent market monitor for PJM, the largest US grid operator, reported in October that 42% (4,017 MW) of the data center demand expected for 2026 to 2029 had been cancelled or delayed.",
+   "Expansion goes on. HD Hyundai Electric announced 591.9 billion won of investment on Dec 15, including a generator plant and an extra-high-voltage transformer plant in Ulsan. Hyosung Heavy is enlarging its Memphis plant and LS Electric its Utah plant."
+  ],
+  "view": "Split the backlog by customer. Utility orders are tied to grid replacement plans, while data center deliveries can slip with the developer's funding. LS Electric's Utah expansion is due early next year, and HD Hyundai Electric's new Ulsan plants in 2029."
+ }
+}

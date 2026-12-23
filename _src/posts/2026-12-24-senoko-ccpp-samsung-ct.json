@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-24",
+ "rank": 5,
+ "section": "industry",
+ "sources": [
+  [
+   "헤럴드경제",
+   "https://biz.heraldcorp.com/article/10973719"
+  ],
+  [
+   "한국경제",
+   "https://hankyung.com/article/202612189205i"
+  ]
+ ],
+ "ko": {
+  "tag": "발전",
+  "title": "삼성물산, 싱가포르 1GW 가스복합발전소 1조8770억원에 단독 수주",
+  "dek": "삼성물산이 싱가포르 세노코 에너지의 가스복합화력발전소를 1조8770억원에 수주했다. 오래된 석유발전소를 헐어낸 자리에 가스터빈, 배열회수보일러, 스팀터빈으로 이뤄진 발전 블록 2기를 놓는다. 용량은 모두 1GW다.",
+  "body": [
+   "설계, 조달, 시공을 삼성물산이 한꺼번에 맡는다. 내년 1월 착공해 2030년 상업운전이 목표다. 계약에는 현지 당국의 승인을 받아야 한다는 조건이 붙어 있다.",
+   "싱가포르는 반도체 공장과 데이터센터가 늘면서 2031년까지 발전설비를 약 26% 늘릴 계획이다. 세노코의 공동 소유주 셈코프는 같은 날 마이크론 싱가포르 사업장에 2028년부터 최대 700MW를 공급하는 계약도 발표했다."
+  ],
+  "view": "계약액을 용량으로 나누면 kW당 188만원쯤이다. 착공이 내년 1월, 상업운전이 2030년이라 일정의 열쇠는 가스터빈 납기다. 가스터빈 제작 슬롯을 언제 잡았는지는 두 기사 모두 밝히지 않았다."
+ },
+ "en": {
+  "tag": "Power",
+  "title": "Samsung C&T wins 1.88 trillion won contract for a 1 GW gas plant in Singapore",
+  "dek": "Samsung C&T will build a combined-cycle gas plant for Singapore's Senoko Energy for 1.877 trillion won. Two power blocks, each with a gas turbine, a heat recovery steam generator and a steam turbine, will stand on the site of an old oil-fired plant. Total capacity is 1 GW.",
+  "body": [
+   "Samsung C&T handles engineering, procurement and construction alone. Work starts in January 2027, with commercial operation targeted for 2030. The contract is conditional on approval from Singapore's authorities.",
+   "Singapore plans to add about 26% to its generating capacity by 2031 as chip plants and data centers grow. Senoko's co-owner Sembcorp announced a deal the same day to supply Micron's Singapore site with up to 700 MW from 2028."
+  ],
+  "view": "The price works out to about 1.88 million won per kW. With a January start and 2030 operation, the schedule hangs on gas turbine delivery. Neither report says when the turbine slots were booked."
+ }
+}

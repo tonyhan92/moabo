@@ -1,0 +1,34 @@
+{
+ "date": "2026-11-03",
+ "section": "industry",
+ "sources": [
+  [
+   "한국경제",
+   "https://www.hankyung.com/article/2026110336751"
+  ],
+  [
+   "뷰어스",
+   "https://theviewers.co.kr/View.aspx?No=4310651"
+  ]
+ ],
+ "ko": {
+  "tag": "원전",
+  "title": "체코 두코바니 시공 협상 결렬, 두산 주기기 계약은 유지",
+  "dek": "한국수력원자력이 두코바니 원전 시공 협상을 10월 29일 접었다. 상대는 대우건설과 두산에너빌리티가 꾸린 컨소시엄이었고, 설계가 바뀔 때 생기는 추가 비용을 누가 낼지를 놓고 끝까지 의견이 갈렸다. 두산이 따로 맺은 주기기 4조9290억원, 터빈발전기 7111억원 계약은 이번 결렬과 상관없이 살아 있다.",
+  "body": [
+   "두산에너빌리티는 올해 원자력 수주 전망을 연초 4조9000억원에서 1조2000억원으로 낮췄다. 3분기까지 원자력 수주는 4000억원 수준이었다.",
+   "반면 회사 전체 수주는 가스터빈과 복합화력 덕에 3분기까지 9조9990억원으로 1년 전보다 85.5% 늘었고, 수주잔고는 26조원을 넘었다."
+  ],
+  "view": "시공과 주기기 공급이 갈라져도 설계 변경이 생기면 주기기 도면 승인과 제작 일정이 같이 흔들린다. 변경 비용 분담은 기자재 계약에서도 똑같이 다시 나올 문제다."
+ },
+ "en": {
+  "tag": "Nuclear",
+  "title": "Czech Dukovany construction talks collapse; Doosan's main equipment contracts stand",
+  "dek": "Korea Hydro & Nuclear Power ended construction contract talks for the Dukovany plant on Oct 29 with a consortium of Daewoo E&C and Doosan Enerbility. They could not agree on who pays for cost increases from design changes. Doosan's separate contracts for the main components (4.93 trillion won) and turbine generators (711.1 billion won) are unaffected.",
+  "body": [
+   "Doosan Enerbility cut its nuclear order forecast for the year from 4.9 trillion won to 1.2 trillion. Nuclear orders through Q3 were around 400 billion.",
+   "Total orders still rose 85.5% to 9.999 trillion won through Q3 on gas turbines and combined-cycle plants, and the backlog topped 26 trillion won."
+  ],
+  "view": "Splitting construction from component supply does not isolate the risk. Design changes still ripple into drawing approvals and manufacturing schedules for the main components, and the same cost-sharing fight will come back there."
+ }
+}

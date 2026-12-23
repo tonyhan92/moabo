@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-24",
+ "rank": 9,
+ "section": "industry",
+ "sources": [
+  [
+   "초이스경제",
+   "http://www.choicenews.co.kr/news/articleView.html?idxno=174157"
+  ],
+  [
+   "글로벌이코노믹",
+   "https://www.g-enews.com/article/Economy/2026/12/20261222134532623883d402397f_1"
+  ],
+  [
+   "글로벌이코노믹",
+   "https://www.g-enews.com/article/Economy/2026/12/2026122009504211692aa6f4cdad_1"
+  ]
+ ],
+ "ko": {
+  "tag": "플랜트",
+  "title": "파푸아 LNG 본계약, 대우건설 3.2조원 현대건설 2.1조원",
+  "dek": "대우건설과 현대건설이 12월 18일 파푸아뉴기니 LNG 사업의 본계약을 나란히 맺었다. 대우건설은 가스전 쪽 중앙가스처리시설(CPF)을 3조2169억원에, 현대건설은 일본 JGC와 함께 액화설비를 짓고 자기 몫으로 약 2조1409억원을 받는다. 두 금액 모두 현지법인 계약분을 더한 값이다.",
+  "body": [
+   "가스는 걸프주의 엘크-앤텔롭 가스전에서 나온다. 대우건설이 짓는 CPF에서 불순물을 걸러 포트모르즈비 근처 액화플랜트로 보낸다. 대우건설은 설계부터 시운전까지 혼자 맡고, 공사 기간은 2031년 10월 18일까지다.",
+   "현대건설과 JGC는 연 400만톤 규모의 액화설비 3기를 새로 짓고 기존 플랜트를 고쳐 200만톤을 더 뽑는다. 합치면 연 600만톤이다. 두 회사 모두 2022년 기본설계(FEED)부터 참여했다.",
+   "사업 주체는 엑슨모빌, 토탈에너지스, 산토스 등이다. 산토스는 12월 17일 최종투자결정을 발표하면서 총투자비를 약 138억5000만 달러, 첫 가스 생산을 2031년으로 제시했다."
+  ],
+  "view": "현대건설 계약은 아직 전액이 풀린 게 아니다. 본공사 착수지시서(FNTP)가 나올 예정인 내년 5월 1일까지는 승인한도가 약 1777억원, 계약액의 8% 정도다. 그 전에는 상세설계와 납기 긴 기자재 발주가 먼저 움직일 가능성이 크다."
+ },
+ "en": {
+  "tag": "Plant",
+  "title": "Papua LNG contracts signed: Daewoo E&C takes 3.2 trillion won, Hyundai E&C 2.1 trillion",
+  "dek": "Daewoo E&C and Hyundai E&C both signed final contracts for the Papua LNG project on Dec 18. Daewoo will build the central processing facility near the gas field for 3.2169 trillion won. Hyundai, working with Japan's JGC on the liquefaction plant, takes about 2.1409 trillion won. Both figures include contracts signed by local subsidiaries.",
+  "body": [
+   "Gas comes from the Elk-Antelope field in Gulf Province. Daewoo's facility cleans it before it is sent to the liquefaction plant near Port Moresby. Daewoo is sole contractor from design to commissioning, with work running to Oct 18, 2031.",
+   "Hyundai and JGC will build three new trains with 4 million tonnes a year of capacity and modify the existing plant for another 2 million, 6 million in all. Both Korean firms have been on the project since front-end design in 2022.",
+   "The owners include ExxonMobil, TotalEnergies and Santos. Santos announced the final investment decision on Dec 17, putting total investment at about $13.85 billion and first gas in 2031."
+  ],
+  "view": "Hyundai's contract is not fully released yet. Until the full notice to proceed, due May 1, the approved limit is about 177.7 billion won, roughly 8% of the contract. Detailed design and long-lead equipment orders will probably move first."
+ }
+}

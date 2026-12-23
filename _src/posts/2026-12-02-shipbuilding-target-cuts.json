@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-02",
+ "section": "market",
+ "sources": [
+  [
+   "하이뉴스",
+   "https://m.hinews.co.kr/view.php?ud=202612021500001999cd8b879b3c_48"
+  ]
+ ],
+ "ko": {
+  "tag": "조선",
+  "title": "수주는 늘었는데 목표주가는 내려가, 증권사 시각 크게 갈린 조선주",
+  "dek": "iM증권이 11월 27일 낸 조선 전망 보고서에서 HD현대중공업 목표가는 46만원이 됐다. 10월 29일 86만원을 53만원으로 깎은 데 이어 한 달 새 두 번째 하향이다. 한화오션(7만원, 이전 9만8000원)과 삼성중공업(2만4000원, 이전 2만8000원)도 함께 낮아졌다.",
+  "body": [
+   "근거로는 중국 조선소의 수주 점유율 77%, LNG선 가격 7.5% 하락, 후판 가격 상승 압력이 제시됐다. 반대로 메리츠증권은 11월 초 HD현대중공업 80만원을 제시해, 같은 달 같은 종목에 34만원 차이가 났다.",
+   "두 시각을 가르는 건 중국 조선소가 LNG선 같은 비싼 배에서도 한국을 따라잡을지에 대한 판단이다. 모아보는 매수나 매도를 권하지 않는다."
+  ],
+  "view": "후판은 계약 뒤 2~3년에 걸쳐 사들인다. 올해 받은 배의 강재 원가는 아직 정해지지 않았다고 보는 게 맞다."
+ },
+ "en": {
+  "tag": "Shipbuilding",
+  "title": "Orders up, target prices down: brokers split on Korean shipbuilders",
+  "dek": "In its Nov 27 outlook, iM Securities cut its HD Hyundai Heavy target to 460,000 won, after cutting it from 860,000 to 530,000 on Oct 29. Hanwha Ocean went to 70,000 won from 98,000, and Samsung Heavy to 24,000 from 28,000.",
+  "body": [
+   "Reasons given: Chinese yards' 77% order share, a 7.5% drop in LNG carrier prices and upward pressure on steel plate. Meritz Securities, by contrast, set 800,000 won for HD Hyundai Heavy in early November.",
+   "The split comes down to whether Chinese yards can catch up on high-value ships like LNG carriers. moabo does not recommend buying or selling."
+  ],
+  "view": "Steel plate is bought over two to three years after a contract is signed, so the steel cost of ships ordered this year is not fixed yet."
+ }
+}

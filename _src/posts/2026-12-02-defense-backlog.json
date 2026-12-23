@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-02",
+ "section": "industry",
+ "sources": [
+  [
+   "쿠키뉴스",
+   "https://www.kukinews.com/article/view/kuk202612020212"
+  ]
+ ],
+ "ko": {
+  "tag": "방산",
+  "title": "방산 4사 수주잔고 95조원대로, 납품은 늘고 새 계약은 더뎌",
+  "dek": "한화에어로스페이스, 현대로템, KAI, LIG D&A의 3분기 말 수주잔고를 합치면 95조3483억원이다. 작년 말 101조원대에서 5.9% 줄었다. 폴란드 물량이 실제로 나가고 있고, 원·달러 환율이 6월 말 1549원에서 9월 말 1353원으로 내려 원화 환산액도 작아졌다.",
+  "body": [
+   "새 일감 후보로는 폴란드 K2 전차 3차 계약(증권가 추정 5조원대)과 K9 자주포 3차 계약(약 6조원), 페루 K2 54대와 K808 장갑차 141대가 꼽힌다. 중동에서는 천궁-II의 카타르, 쿠웨이트 수출이 거론된다.",
+   "KAI는 9월 KF-21 첫 양산기 납품을 시작했지만 3분기까지 신규 수주는 연간 목표의 21% 수준에 그쳤다."
+  ],
+  "view": "잔고가 준다는 건 납품이 실제로 진행 중이라는 뜻이기도 하다. 폴란드처럼 현지 생산 비중이 커지는 계약은 국내 부품 물량보다 기술 이전 문서와 현지 품질 감독 수요를 늘린다."
+ },
+ "en": {
+  "tag": "Defense",
+  "title": "Korea's four defense majors see backlog slip to 95 trillion won as deliveries outpace new deals",
+  "dek": "Hanwha Aerospace, Hyundai Rotem, KAI and LIG D&A held a combined 95.35 trillion won in orders at the end of September, down 5.9% from just over 101 trillion at the end of last year. Poland deliveries are going out, and a stronger won (1,549 per dollar in June to 1,353 in September) shrank the won value of export contracts.",
+  "body": [
+   "Candidates to refill it include a third Polish K2 tank contract (brokers estimate around 5 trillion won), a third K9 howitzer contract (about 6 trillion), and Peru's 54 K2 tanks plus 141 K808 armored vehicles. Cheongung-II air defense sales to Qatar and Kuwait are also mentioned.",
+   "KAI began delivering production KF-21 fighters in September, but its new orders through Q3 reached only about 21% of its annual target."
+  ],
+  "view": "A falling backlog also means deliveries are really happening. Contracts with more local production, like Poland's, shift demand from Korean parts toward technology-transfer documents and on-site quality supervision."
+ }
+}

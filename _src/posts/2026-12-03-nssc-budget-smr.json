@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-03",
+ "section": "industry",
+ "sources": [
+  [
+   "연합뉴스",
+   "https://www.yna.co.kr/view/AKR20261203045900017"
+  ]
+ ],
+ "ko": {
+  "tag": "원전",
+  "title": "원안위 내년 예산 3079억원, 비경수형 SMR 심사 준비에 돈 붙었다",
+  "dek": "국회가 2일 통과시킨 원자력안전위원회의 2027년 예산은 3079억원이다. 정부가 처음 낸 안보다 49억원 늘었고 올해보다는 5.2% 많다. 물이 아닌 냉각재를 쓰는 SMR의 규제 틀을 짜는 연구에 80억원, 사업자가 내년에 신청할 노형 사전검토에 27억원이 잡혔다.",
+  "body": [
+   "정부가 개발 중인 i-SMR의 안전성 검증 기술에는 123억원을 쓴다. 출력 조절 운전, AI 도입, 원전 해체 같은 새 규제 과제 연구에는 705억원이 들어간다.",
+   "내년 1월부터는 원전이 돌아가는 동안 검사하는 상시검사 제도가 시행된다. 이에 맞춰 정기검사 예산은 올해보다 25억원 많은 77억원으로 잡혔다. 원안위는 내년 상반기 세종시로 옮긴다."
+  ],
+  "view": "상시검사가 시작되면 계획예방정비 기간에 몰리던 검사 일부가 운전 중으로 넘어온다. 발전소 쪽 검사 대응 인력을 한 해 내내 나눠 배치해야 한다는 뜻이다."
+ },
+ "en": {
+  "tag": "Nuclear",
+  "title": "Korea's nuclear regulator gets 307.9 billion won for 2027, with money set aside for non-water-cooled SMRs",
+  "dek": "The National Assembly passed the Nuclear Safety and Security Commission's 2027 budget on Dec 2 at 307.9 billion won, 4.9 billion more than the government asked for and 5.2% above this year. It includes 8 billion won to build a licensing framework for SMRs that use coolants other than water, and 2.7 billion for pre-application reviews of reactor designs expected next year.",
+  "body": [
+   "The government-backed i-SMR gets 12.3 billion won for safety verification tools. Research on new regulatory topics such as load-following operation, AI use and decommissioning gets 70.5 billion.",
+   "From January, Korea starts inspecting reactors while they run, not only during outages. The periodic inspection budget rises by 2.5 billion to 7.7 billion won. The commission moves to Sejong in the first half of next year."
+  ],
+  "view": "Online inspections move part of the work that used to pile up during planned outages into normal operation. Plants will need inspection support staff spread across the whole year."
+ }
+}

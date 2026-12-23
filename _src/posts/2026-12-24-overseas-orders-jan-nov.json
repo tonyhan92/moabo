@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-24",
+ "rank": 4,
+ "section": "industry",
+ "sources": [
+  [
+   "미디어펜",
+   "https://www.mediapen.com/news/view/1145033"
+  ],
+  [
+   "글로벌이코노믹",
+   "https://www.g-enews.com/article/Economy/2026/12/20261214112029291883d402397f_1"
+  ]
+ ],
+ "ko": {
+  "tag": "해외건설",
+  "title": "해외건설 수주 41% 줄었지만 체코 원전 빼면 2.4% 늘었다",
+  "dek": "해외건설협회 집계로 올해 1~11월 해외건설 수주는 265억707만 달러다. 지난해 같은 기간 446억957만 달러보다 40.6% 적다. 지난해 숫자에는 체코 두코바니 원전 187억2000만 달러가 들어 있었다. 이를 빼고 비교하면 올해가 약 2.4% 많다.",
+  "body": [
+   "지역이 크게 바뀌었다. 중동은 63억 달러로 46.3% 줄었고, 북미·태평양은 56억6000만 달러로 75.4%, 아시아는 54억8000만 달러로 53.9% 늘었다.",
+   "회사별로는 삼성E&A가 51억5000만 달러로 1위다. 사우디 비료 플랜트 SAN-7 한 건이 약 35억 달러였다. 쌍용건설은 싱가포르 병원 공사를 따내 24억4000만 달러로 11위에서 5위로 올라섰다."
+  ],
+  "view": "큰 계약 하나가 한 해 통계를 뒤집는 시장이다. 일감이 실제로 느는지 보려면 총액보다 건수가 낫다. 신규 수주는 509건에서 559건으로 9.8% 늘었다."
+ },
+ "en": {
+  "tag": "EPC",
+  "title": "Korea's overseas construction orders fell 41%, but rose 2.4% without the Czech reactors",
+  "dek": "Korean builders won $26.51 billion overseas from January to November, down 40.6% from $44.61 billion a year earlier, according to the International Contractors Association of Korea. Last year's figure included $18.72 billion for the Dukovany reactors in Czechia. Leave that out and this year is about 2.4% higher.",
+  "body": [
+   "The map has changed. The Middle East fell 46.3% to $6.3 billion, while North America and the Pacific rose 75.4% to $5.66 billion and Asia rose 53.9% to $5.48 billion.",
+   "Samsung E&A leads with $5.15 billion, of which the SAN-7 fertilizer plant in Saudi Arabia accounts for about $3.5 billion. Ssangyong E&C moved from 11th to fifth with $2.44 billion after winning a Singapore hospital."
+  ],
+  "view": "One large contract can flip a whole year of this data. The number of deals says more about workload: new contracts rose 9.8%, from 509 to 559."
+ }
+}
