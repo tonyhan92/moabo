@@ -1,0 +1,59 @@
+{
+ "date": "2026-12-26",
+ "rank": 1,
+ "section": "industry",
+ "sources": [
+  [
+   "초이스경제",
+   "http://www.choicenews.co.kr/news/articleView.html?idxno=174157"
+  ],
+  [
+   "글로벌이코노믹",
+   "https://www.g-enews.com/article/Economy/2026/12/20261222134532623883d402397f_1"
+  ],
+  [
+   "토요경제",
+   "https://sateconomy.co.kr/news/view/1065596248568295"
+  ],
+  [
+   "PwC Australia",
+   "https://www.pwc.com.au/legal/publications/understanding-contract-terms-mechanisms-for-starting-early.html"
+  ]
+ ],
+ "ko": {
+  "tag": "플랜트",
+  "title": "FEED, LOA, EPC, FID, FNTP 뜻: 플랜트 수주 기사 읽는 순서",
+  "dek": "플랜트 기사에는 \"수주\"라는 말이 여러 단계에 쓰인다. 기본설계(FEED)를 따낸 것도, 낙찰통지서(LOA)를 받은 것도, 본계약(EPC)을 맺은 것도 수주라고 부른다. 돈이 실제로 풀리는 시점은 저마다 다르다. 올해 계약 두 건으로 순서를 정리했다.",
+  "body": [
+   "## FEED: 기본설계",
+   "공사비와 일정을 가늠할 만큼 설계를 구체화하는 단계다. 파푸아 LNG에서 대우건설과 현대건설은 2022년 FEED부터 들어가 4년 뒤 본계약을 맺었다. FEED를 맡았다고 본공사가 보장되지는 않는다.",
+   "## LOA: 낙찰통지서",
+   "발주처가 시공사를 골랐다고 알리는 문서다. 삼성E&A는 2월 말 LOA를 받고 12월 2일에 3조6376억원 본계약을 맺었다. 아홉 달이 걸렸다.",
+   "## FID: 최종투자결정",
+   "사업주들이 돈을 넣기로 확정하는 결정이다. 파푸아 LNG는 12월 17일 FID가 발표됐고, 하루 뒤 시공 계약이 이어졌다.",
+   "## EPC: 본계약",
+   "설계(Engineering), 조달(Procurement), 시공(Construction)을 한 회사가 묶어 맡는 계약이다. 공시되는 계약금액은 보통 이 단계의 숫자다.",
+   "## LNTP와 FNTP: 착수지시서",
+   "제한 착수지시(LNTP)는 계약 범위 가운데 일부만 먼저 하라는 지시다. 범위와 기한, 지급할 금액을 정해 둔다. 전체 착수지시(FNTP)가 나와야 나머지가 시작된다. 현대건설의 파푸아 LNG 계약은 약 2조1409억원이지만, FNTP가 예정된 내년 5월 1일까지는 약 1777억원까지만 승인돼 있다."
+  ],
+  "view": "기사를 볼 때는 금액보다 지금 어느 단계인지를 먼저 확인하면 된다. LOA와 FNTP 사이에는 몇 달씩 빈 시간이 있고, 그동안 매출은 거의 잡히지 않는다."
+ },
+ "en": {
+  "tag": "Plant",
+  "title": "FEED, LOA, EPC, FID and FNTP: how to read plant contract news",
+  "dek": "Plant news uses the word \"win\" for several different stages: a front-end design job, a letter of award, or a full EPC contract. The money is released at different times. Two of this year's Korean contracts show the order.",
+  "body": [
+   "## FEED: front-end engineering design",
+   "Design is developed far enough to estimate cost and schedule. Daewoo E&C and Hyundai E&C joined Papua LNG at FEED in 2022 and signed final contracts four years later. Doing the FEED does not guarantee the main job.",
+   "## LOA: letter of award",
+   "The client tells a contractor it has been chosen. Samsung E&A received one in late February and signed its 3.6376 trillion won contract on Dec 2, nine months later.",
+   "## FID: final investment decision",
+   "The owners commit the money. Papua LNG's FID was announced on Dec 17, and the construction contracts followed a day later.",
+   "## EPC: the main contract",
+   "One contractor takes engineering, procurement and construction together. The contract values in company disclosures usually come from this stage.",
+   "## LNTP and FNTP: notices to proceed",
+   "A limited notice to proceed releases only part of the work, with a set scope, time limit and amount. The rest starts with the full notice. Hyundai's Papua LNG contract is worth about 2.1409 trillion won, but only about 177.7 billion is approved until the full notice, due May 1."
+  ],
+  "view": "Check the stage before the amount. Months can pass between a letter of award and the full notice, and little revenue is booked in between."
+ }
+}

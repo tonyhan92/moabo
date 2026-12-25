@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-26",
+ "rank": 2,
+ "section": "industry",
+ "sources": [
+  [
+   "헤럴드경제",
+   "https://biz.heraldcorp.com/article/10963507"
+  ],
+  [
+   "이투데이",
+   "https://www.etoday.co.kr/news/view/2659296"
+  ]
+ ],
+ "ko": {
+  "tag": "조선",
+  "title": "한화오션 LNG선 10척 3.2조원, 같은 크기 FSRU는 1척에 4724억원",
+  "dek": "한화오션이 12월 9일 미주 선주와 LNG운반선 10척, 3조2222억원 계약을 공시했다. 회사 기준 상선 단일 계약으로는 가장 크다. 다음 날에는 아시아 선주에게서 LNG-FSRU 1척을 4724억원에 받았다. 이틀 동안 11척, 3조6946억원이다.",
+  "body": [
+   "LNG운반선은 2031년 5월까지, FSRU는 2029년 하반기까지 모두 거제에서 지어 넘긴다. FSRU는 LNG를 받아 저장했다가 기체로 되돌려 육지로 보내는 배로, 육상 터미널 대신 쓴다.",
+   "올해 누적 수주는 58척(기), 113억5000만 달러가 됐다. 회사는 미국 LNG 수출이 늘면서 운반선 수요도 이어질 것으로 본다."
+  ],
+  "view": "LNG운반선은 척당 약 3222억원, 17만4000㎥급 FSRU는 4724억원으로 47%쯤 비싸다. 재기화 설비와 해상 계류, 육상 송출에 맞춘 설계가 값 차이의 큰 부분일 것이다. 배 척수보다 어떤 배인지가 매출을 좌우한다."
+ },
+ "en": {
+  "tag": "Shipbuilding",
+  "title": "Hanwha Ocean wins 10 LNG carriers for 3.2 trillion won, then one FSRU for 472 billion",
+  "dek": "Hanwha Ocean disclosed a 3.2222 trillion won contract for 10 LNG carriers with an owner in the Americas on Dec 9, its largest single merchant ship deal. A day later it won one LNG FSRU from an Asian owner for 472.4 billion won. That makes 11 vessels and 3.6946 trillion won in two days.",
+  "body": [
+   "All will be built at Geoje, with the carriers due by May 2031 and the FSRU in the second half of 2029. An FSRU stores LNG, turns it back into gas and sends it ashore, doing the job of a land terminal.",
+   "Orders for the year reached 58 units and $11.35 billion. The company expects carrier demand to hold up as US LNG exports grow."
+  ],
+  "view": "The carriers cost about 322 billion won each and the 174,000 cubic meter FSRU 472.4 billion, roughly 47% more. Regasification equipment, mooring and shore delivery probably explain much of the gap. The type of ship matters more to revenue than the count."
+ }
+}

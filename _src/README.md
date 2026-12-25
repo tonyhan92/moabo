@@ -10,3 +10,5 @@ To add a post, copy a file in `posts/`, name it `YYYY-MM-DD-slug.json`, and set 
 - `ko` / `en`: `tag`, `title`, `dek`, `body` (a line starting with `## ` becomes a subheading), `view` (the engineer's take, never stated as reported fact)
 - `updated`: optional date when a published post is corrected
 - To replace a share image after changing a title, delete its file in `img/og/` and build again.
+
+Add a contract to the order table in `orders.json` when its value is confirmed in a report or filing. `post` is the slug of our own post about it, or empty.

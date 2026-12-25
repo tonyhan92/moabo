@@ -1,0 +1,342 @@
+[
+ {
+  "date": "2026-12-18",
+  "topic": "plant",
+  "source": "http://www.choicenews.co.kr/news/articleView.html?idxno=174157",
+  "post": "2026-12-24-papua-lng-daewoo-hyundai",
+  "ko": {
+   "company": "대우건설",
+   "project": "파푸아 LNG 중앙가스처리시설(CPF)",
+   "region": "파푸아뉴기니",
+   "amount": "3조2169억원",
+   "until": "2031-10"
+  },
+  "en": {
+   "company": "Daewoo E&C",
+   "project": "Papua LNG central processing facility",
+   "region": "Papua New Guinea",
+   "amount": "KRW 3.2169tn",
+   "until": "2031-10"
+  }
+ },
+ {
+  "date": "2026-12-18",
+  "topic": "plant",
+  "source": "https://www.g-enews.com/article/Economy/2026/12/20261222134532623883d402397f_1",
+  "post": "2026-12-24-papua-lng-daewoo-hyundai",
+  "ko": {
+   "company": "현대건설",
+   "project": "파푸아 LNG 액화설비 3기 (JGC 공동)",
+   "region": "파푸아뉴기니",
+   "amount": "약 2조1409억원",
+   "until": ""
+  },
+  "en": {
+   "company": "Hyundai E&C",
+   "project": "Papua LNG, three trains (with JGC)",
+   "region": "Papua New Guinea",
+   "amount": "about KRW 2.1409tn",
+   "until": ""
+  }
+ },
+ {
+  "date": "2026-12-18",
+  "topic": "plant",
+  "source": "https://biz.heraldcorp.com/article/10973719",
+  "post": "2026-12-24-senoko-ccpp-samsung-ct",
+  "ko": {
+   "company": "삼성물산",
+   "project": "세노코 1GW 가스복합발전소",
+   "region": "싱가포르",
+   "amount": "1조8770억원",
+   "until": "2030"
+  },
+  "en": {
+   "company": "Samsung C&T",
+   "project": "Senoko 1 GW combined-cycle plant",
+   "region": "Singapore",
+   "amount": "KRW 1.877tn",
+   "until": "2030"
+  }
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "shipbuilding",
+  "source": "https://www.etoday.co.kr/news/view/2659296",
+  "post": "2026-12-26-hanwha-ocean-lng-fsru",
+  "ko": {
+   "company": "한화오션",
+   "project": "LNG-FSRU 1척",
+   "region": "아시아 선주",
+   "amount": "4724억원",
+   "until": "2029 하반기"
+  },
+  "en": {
+   "company": "Hanwha Ocean",
+   "project": "LNG FSRU, 1 unit",
+   "region": "Asian owner",
+   "amount": "KRW 472.4bn",
+   "until": "2H 2029"
+  }
+ },
+ {
+  "date": "2026-12-09",
+  "topic": "shipbuilding",
+  "source": "https://biz.heraldcorp.com/article/10963507",
+  "post": "2026-12-26-hanwha-ocean-lng-fsru",
+  "ko": {
+   "company": "한화오션",
+   "project": "LNG운반선 10척",
+   "region": "미주 선주",
+   "amount": "3조2222억원",
+   "until": "2031-05"
+  },
+  "en": {
+   "company": "Hanwha Ocean",
+   "project": "LNG carriers, 10 ships",
+   "region": "Americas owner",
+   "amount": "KRW 3.2222tn",
+   "until": "2031-05"
+  }
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "plant",
+  "source": "https://sateconomy.co.kr/news/view/1065596248568295",
+  "post": "2026-12-24-samsung-ea-undisclosed-chemical-plant",
+  "ko": {
+   "company": "삼성E&A",
+   "project": "화공플랜트 (사업명 비공개)",
+   "region": "비공개",
+   "amount": "3조6376억원",
+   "until": "2032-03"
+  },
+  "en": {
+   "company": "Samsung E&A",
+   "project": "Chemical plant (name undisclosed)",
+   "region": "Undisclosed",
+   "amount": "KRW 3.6376tn",
+   "until": "2032-03"
+  }
+ },
+ {
+  "date": "2026-12-01",
+  "topic": "shipbuilding",
+  "source": "https://www.asiatime.co.kr/article/20261201500131",
+  "post": "2026-12-01-samsung-heavy-lng-shuttle",
+  "ko": {
+   "company": "삼성중공업",
+   "project": "LNG운반선 1척, 셔틀탱커 1척",
+   "region": "오세아니아·유럽 선주",
+   "amount": "5354억원",
+   "until": ""
+  },
+  "en": {
+   "company": "Samsung Heavy",
+   "project": "LNG carrier and shuttle tanker, 1 each",
+   "region": "Oceania and European owners",
+   "amount": "KRW 535.4bn",
+   "until": ""
+  }
+ },
+ {
+  "date": "2026-12-01",
+  "topic": "shipbuilding",
+  "source": "https://www.g-enews.com/article/World/2026/12/20261217110038630fbbec65dfb_1",
+  "post": "",
+  "ko": {
+   "company": "대한조선",
+   "project": "수에즈막스 유조선 2척",
+   "region": "오세아니아 선주",
+   "amount": "2508억원",
+   "until": ""
+  },
+  "en": {
+   "company": "Daehan Shipbuilding",
+   "project": "Suezmax tankers, 2 ships",
+   "region": "Oceania owner",
+   "amount": "KRW 250.8bn",
+   "until": ""
+  }
+ },
+ {
+  "date": "2026-11",
+  "topic": "power",
+  "source": "http://www.finomy.com/news/articleView.html?idxno=268659",
+  "post": "",
+  "ko": {
+   "company": "LS일렉트릭",
+   "project": "빅테크 데이터센터 배전반",
+   "region": "글로벌 빅테크",
+   "amount": "약 1300억원",
+   "until": ""
+  },
+  "en": {
+   "company": "LS Electric",
+   "project": "Switchgear for a big tech data center",
+   "region": "Global big tech",
+   "amount": "about KRW 130bn",
+   "until": ""
+  }
+ },
+ {
+  "date": "2026-09",
+  "topic": "power",
+  "source": "http://www.finomy.com/news/articleView.html?idxno=268659",
+  "post": "",
+  "ko": {
+   "company": "효성중공업",
+   "project": "AI 데이터센터용 765kV·345kV 변압기",
+   "region": "미국",
+   "amount": "3865억원",
+   "until": ""
+  },
+  "en": {
+   "company": "Hyosung Heavy",
+   "project": "765 kV and 345 kV transformers for AI data centers",
+   "region": "United States",
+   "amount": "KRW 386.5bn",
+   "until": ""
+  }
+ },
+ {
+  "date": "2026-09",
+  "topic": "plant",
+  "source": "https://www.viva100.com/article/20261013500914",
+  "post": "2026-11-27-samsung-ea-san7",
+  "ko": {
+   "company": "삼성E&A",
+   "project": "SAN-7 비료 플랜트",
+   "region": "사우디아라비아",
+   "amount": "34억6320만 달러",
+   "until": "2030"
+  },
+  "en": {
+   "company": "Samsung E&A",
+   "project": "SAN-7 fertilizer plant",
+   "region": "Saudi Arabia",
+   "amount": "USD 3.463bn",
+   "until": "2030"
+  }
+ },
+ {
+  "date": "2026-09",
+  "topic": "plant",
+  "source": "https://www.viva100.com/article/20261013500914",
+  "post": "",
+  "ko": {
+   "company": "쌍용건설",
+   "project": "뜽아 종합병원",
+   "region": "싱가포르",
+   "amount": "20억9210만 달러",
+   "until": ""
+  },
+  "en": {
+   "company": "Ssangyong E&C",
+   "project": "Tengah general hospital",
+   "region": "Singapore",
+   "amount": "USD 2.092bn",
+   "until": ""
+  }
+ },
+ {
+  "date": "2026-08",
+  "topic": "power",
+  "source": "http://www.finomy.com/news/articleView.html?idxno=268659",
+  "post": "",
+  "ko": {
+   "company": "LS일렉트릭",
+   "project": "북미 빅테크 데이터센터 전력설비",
+   "region": "북미",
+   "amount": "2309억원",
+   "until": ""
+  },
+  "en": {
+   "company": "LS Electric",
+   "project": "Power equipment for a big tech data center",
+   "region": "North America",
+   "amount": "KRW 230.9bn",
+   "until": ""
+  }
+ },
+ {
+  "date": "2026-07",
+  "topic": "power",
+  "source": "http://www.finomy.com/news/articleView.html?idxno=268659",
+  "post": "",
+  "ko": {
+   "company": "HD현대일렉트릭",
+   "project": "빅테크 장기 공급 기본계약",
+   "region": "글로벌 빅테크",
+   "amount": "최대 1조1212억원",
+   "until": ""
+  },
+  "en": {
+   "company": "HD Hyundai Electric",
+   "project": "Long-term framework with a big tech firm",
+   "region": "Global big tech",
+   "amount": "up to KRW 1.1212tn",
+   "until": ""
+  }
+ },
+ {
+  "date": "2026-06",
+  "topic": "shipbuilding",
+  "source": "https://m.inews24.com/v/2034626",
+  "post": "",
+  "ko": {
+   "company": "삼성중공업",
+   "project": "델핀 FLNG 1기",
+   "region": "미국",
+   "amount": "28억8000만 달러",
+   "until": ""
+  },
+  "en": {
+   "company": "Samsung Heavy",
+   "project": "Delfin FLNG, 1 unit",
+   "region": "United States",
+   "amount": "USD 2.88bn",
+   "until": ""
+  }
+ },
+ {
+  "date": "2026-05",
+  "topic": "power",
+  "source": "http://www.finomy.com/news/articleView.html?idxno=268659",
+  "post": "",
+  "ko": {
+   "company": "HD현대일렉트릭",
+   "project": "중부 전력회사 공급계약",
+   "region": "미국",
+   "amount": "1730억원",
+   "until": ""
+  },
+  "en": {
+   "company": "HD Hyundai Electric",
+   "project": "Supply contract with a central US utility",
+   "region": "United States",
+   "amount": "KRW 173bn",
+   "until": ""
+  }
+ },
+ {
+  "date": "2026-02",
+  "topic": "power",
+  "source": "http://www.finomy.com/news/articleView.html?idxno=268659",
+  "post": "",
+  "ko": {
+   "company": "효성중공업",
+   "project": "765kV 초고압변압기·리액터",
+   "region": "미국",
+   "amount": "7871억원",
+   "until": ""
+  },
+  "en": {
+   "company": "Hyosung Heavy",
+   "project": "765 kV transformers and reactors",
+   "region": "United States",
+   "amount": "KRW 787.1bn",
+   "until": ""
+  }
+ }
+]

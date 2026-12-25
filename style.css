@@ -130,3 +130,13 @@ footer p{margin:.3rem 0}footer a{color:var(--sub)}
 @media (max-width:759px){.wrap>.block{margin-left:-16px;margin-right:-16px}}
 .rows h2{font-size:1.03rem;line-height:1.45;margin:0 0 .3rem}
 @media (max-width:759px){.ad-top{padding:0 16px}.col-main .ad-top{margin-left:0;margin-right:0}}
+
+/* order table */
+.block+.block{margin-top:16px}.scroll{overflow-x:auto}
+.orders th,.orders td{text-align:left;vertical-align:top;font-size:.92rem;font-weight:400;color:var(--ink)}
+.orders thead th{font-size:.8rem;color:var(--sub);font-weight:600}
+.orders tbody th{font-weight:700}
+.orders td:first-child{white-space:nowrap;color:var(--sub);font-size:.84rem}
+.orders td:last-child{font-weight:600;min-width:6.2rem}
+.orders small{display:block;margin-top:.15rem;font-size:.84rem}
+.orders .ref{color:var(--sub)}

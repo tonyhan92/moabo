@@ -7,7 +7,7 @@ Every page, feed, sitemap and share image comes from here, so never edit the gen
 GitHub Pages does not publish folders that start with an underscore, so _src stays off the site.
 Share images need Pillow; without it, existing images are kept and new posts use the site image.
 """
-import html, json, re, sys
+import csv, html, io, json, re, sys
 from datetime import date
 from email.utils import format_datetime
 from datetime import datetime, timedelta, timezone
@@ -74,7 +74,7 @@ SOURCE_EN = {"에너지데일리": "Energy Daily", "지디넷코리아": "ZDNet 
              "머니투데이": "Money Today", "한국경제": "Korea Economic Daily", "글로벌이코노믹": "Global Economic", "폴리뉴스": "Polinews", "핀포인트뉴스": "Pinpoint News",
              "해사신문": "Haesa News", "미디어펜": "Mediapen", "뉴스핌": "Newspim", "아시아타임즈": "Asia Time", "연합뉴스": "Yonhap", "뷰어스": "Viewers",
              "현대경제신문": "Hyundai Economic Newspaper", "스트레이트뉴스": "Straight News", "쿠키뉴스": "Kuki News", "이지경제": "EZ Economy",
-             "토요경제": "Sat Economy", "헤럴드경제": "Herald Business", "뉴시스": "Newsis"}  # a name missing here shows in Korean
+             "토요경제": "Sat Economy", "헤럴드경제": "Herald Business", "이투데이": "Etoday", "뉴시스": "Newsis"}  # a name missing here shows in Korean
 esc = lambda s: html.escape(s, quote=True)
 
 
@@ -174,7 +174,8 @@ def row(lang, p, dek=True, h="h3"):
 
 def topic_links(lang, posts):
     n = 1 if lang == "en" else 0
-    items = "".join(f'<a href="{url(lang, f"topic/{s}/")}">{esc(v[n])} <small>{sum(p["topic"] == s for p in posts)}</small></a>'
+    orders = f'<a href="{url(lang, "orders/")}">{"2026 수주 현황표" if lang == "ko" else "2026 order table"}</a>'
+    items = orders + "".join(f'<a href="{url(lang, f"topic/{s}/")}">{esc(v[n])} <small>{sum(p["topic"] == s for p in posts)}</small></a>'
                     for s, v in TOPICS.items() if any(p["topic"] == s for p in posts))
     return f'<nav class="topics" aria-label="{T[lang]["topics"]}">{items}</nav>'
 
@@ -241,6 +242,56 @@ def listing(lang, path, h1, title, desc, posts, *, intro="", robots="", here="")
     body = (f'<div class="mast"><h1>{esc(h1)}</h1></div>{intro}'
             f'<section class="block"><ol class="rows">{"".join(row(lang, p, h="h2") for p in posts)}</ol></section>')
     return page(lang, path, title, desc, body, robots=robots, here=here, extra=crumbs([(t["crumb"], t["home"]), (h1, url(lang, path))]))
+
+
+def load_orders(posts):
+    rows, slugs = json.loads((SRC / "orders.json").read_text(encoding="utf-8")), {p["slug"] for p in posts}
+    for o in rows:
+        assert re.fullmatch(r"\d{4}-\d\d(-\d\d)?", o["date"]) and o["topic"] in TOPICS and o["source"].startswith("http"), o
+        assert not o["post"] or o["post"] in slugs, f"orders.json: no post named {o['post']}"
+    return sorted(rows, key=lambda o: o["date"], reverse=True)
+
+
+ORDER_HEAD = {"ko": ("시기", "회사", "사업", "지역·발주처", "계약금액", "완료 예정"),
+              "en": ("Date", "Company", "Project", "Region / client", "Value", "Due")}
+
+
+def orders_csv(lang, orders):
+    out = io.StringIO()
+    w = csv.writer(out, lineterminator="\n")
+    w.writerow(ORDER_HEAD[lang] + ("출처" if lang == "ko" else "Source",))
+    for o in orders:
+        c = o[lang]
+        w.writerow([o["date"], c["company"], c["project"], c["region"], c["amount"], c["until"], o["source"]])
+    return "\ufeff" + out.getvalue()   # the mark makes Excel read Korean correctly
+
+
+def orders_page(lang, orders, updated):
+    t, ko, n = T[lang], lang == "ko", 1 if lang == "en" else 0
+    h1 = "2026년 플랜트·조선·전력기기 수주 현황표" if ko else "Major Korean plant, ship and power orders in 2026"
+    desc = ("2026년 한국 플랜트, 조선, 전력기기 회사의 주요 수주를 시기, 사업, 계약금액, 출처와 함께 표로 정리했습니다. CSV로 내려받을 수 있습니다." if ko else
+            "A sourced table of major 2026 orders won by Korean plant, shipbuilding and power equipment companies, with dates and values. CSV download included.")
+    intro = ("기사와 공시로 금액을 확인한 계약만 싣습니다. 전체 수주 목록은 아니며, 새로 확인되는 대로 더합니다. 원화와 달러는 발표된 통화 그대로 적었습니다." if ko else
+             "Only contracts whose value was confirmed in a report or filing are listed. This is not a complete list, and it grows as more are checked. Values are in the currency announced.")
+    blocks = ""
+    for s, v in TOPICS.items():
+        rows = ""
+        for o in (o for o in orders if o["topic"] == s):
+            c = o[lang]
+            name = f'<a href="{url(lang, "a/" + o["post"] + ".html")}">{esc(c["project"])}</a>' if o["post"] else esc(c["project"])
+            link = f'<a class="ref" href="{esc(o["source"])}" rel="noopener" target="_blank">{t["source"]}</a>'
+            due = f' · {"완료" if ko else "due"} {esc(c["until"].replace("-", "."))}' if c["until"] else ""
+            rows += (f'<tr><td>{dots(o["date"])}</td><th scope="row">{esc(c["company"])}<small>{name}</small></th>'
+                     f'<td>{esc(c["region"])}<small>{link}{due}</small></td><td>{esc(c["amount"])}</td></tr>')
+        if rows:
+            head = "".join(f'<th scope="col">{x}</th>' for x in ((ORDER_HEAD[lang][0], "회사와 사업" if ko else "Company and project") + ORDER_HEAD[lang][3:5]))
+            blocks += f'<section class="block"><h2 class="rule">{esc(v[n])}</h2><div class="scroll"><table class="orders"><thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table></div></section>'
+    body = (f'<div class="mast"><h1>{esc(h1)}</h1><p>{t["updated"]} {dots(updated)}</p></div><p class="intro">{esc(intro)} '
+            f'<a href="{url(lang, "orders/orders.csv")}" download>{"CSV 내려받기" if ko else "Download CSV"}</a></p>{blocks}')
+    data = ld({"@context": "https://schema.org", "@type": "Dataset", "name": h1, "description": desc, "url": SITE + url(lang, "orders/"), "inLanguage": lang,
+               "dateModified": updated, "temporalCoverage": "2026", "creator": {"@type": "Organization", "name": "모아보", "url": SITE + "/"},
+               "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": SITE + url(lang, "orders/orders.csv")}]})
+    return page(lang, "orders/", f"{h1} | {t['name']}", desc, body, extra=data + crumbs([(t["crumb"], t["home"]), (h1, url(lang, "orders/"))]))
 
 
 def feed(lang, posts):
@@ -319,6 +370,7 @@ def share_images(posts):
 
 def main():
     posts = load_posts()
+    orders = load_orders(posts)
     share_images(posts)
     pages, entries, newest = {}, [], posts[0]["date"]
     for lang in ("ko", "en"):
@@ -328,6 +380,8 @@ def main():
         pages[pre + "feed.xml"] = feed(lang, posts)
         pages[pre + "news/index.html"] = listing(lang, "news/", t["archive"], f"{t['archive']} | {t['name']}", t["archive_desc"], posts,
                                                  intro=topic_links(lang, posts), here=url(lang, "news/"))
+        pages[pre + "orders/index.html"] = orders_page(lang, orders, newest)
+        pages[pre + "orders/orders.csv"] = orders_csv(lang, orders)
         for p in posts:
             pages[f"{pre}a/{p['slug']}.html"] = article(lang, p, posts)
         for s, v in TOPICS.items():
@@ -341,7 +395,7 @@ def main():
     pages["404.html"] = page("ko", "404.html", "페이지를 찾을 수 없습니다 | 모아보", "요청한 주소에 페이지가 없습니다.",
                              (SRC / "404.html").read_text(encoding="utf-8"), both=False, robots="noindex")
 
-    entries = [("", newest, True), ("news/", newest, True)]
+    entries = [("", newest, True), ("orders/", newest, True), ("news/", newest, True)]
     for s in TOPICS:
         mine = [p for p in posts if p["topic"] == s]
         if len(mine) >= MIN_TOPIC_POSTS:
