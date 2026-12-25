@@ -17,7 +17,7 @@ SRC = Path(__file__).resolve().parent
 ROOT = SRC.parent
 SITE = "https://moabo.me"
 KST = timezone(timedelta(hours=9))
-NEWSLETTER = ""       # signup form address; the signup box and its privacy note appear once this is set
+NEWSLETTER = "https://page.stibee.com/subscriptions/538217"       # signup form address; the signup box and its privacy note appear once this is set
 HOME_ROWS = 12        # industry posts listed on the home page under the lead
 MIN_TOPIC_POSTS = 3   # smaller topic pages stay out of search until they have enough to read
 
@@ -412,7 +412,7 @@ def main():
         if len(mine) >= MIN_TOPIC_POSTS:
             entries.append((f"topic/{s}/", mine[0]["date"], True))
     entries += [(f"a/{p['slug']}.html", p.get("updated", p["date"]), True) for p in posts]
-    entries += [("about.html", "2026-12-24", False), ("privacy.html", "2026-12-24", False)]
+    entries += [("about.html", "2026-12-24", False), ("privacy.html", "2026-12-25", False)]
     pages["sitemap.xml"] = sitemap(entries)
 
     for name, text in pages.items():
