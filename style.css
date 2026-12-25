@@ -140,3 +140,9 @@ footer p{margin:.3rem 0}footer a{color:var(--sub)}
 .orders td:last-child{font-weight:600;min-width:6.2rem}
 .orders small{display:block;margin-top:.15rem;font-size:.84rem}
 .orders .ref{color:var(--sub)}
+
+/* newsletter signup */
+.signup{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;max-width:760px;margin:16px 0;padding:18px 20px;border-radius:var(--r);background:var(--card)}
+.col-main .signup{margin:0;max-width:none}
+.signup p{margin:.2rem 0 0;font-size:.9rem;color:var(--sub)}.signup>div{flex:1 1 260px}
+.signup a{padding:.6rem 1rem;border-radius:10px;background:#1b64da;color:#fff;font-weight:700;font-size:.92rem;text-decoration:none}

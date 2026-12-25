@@ -17,6 +17,7 @@ SRC = Path(__file__).resolve().parent
 ROOT = SRC.parent
 SITE = "https://moabo.me"
 KST = timezone(timedelta(hours=9))
+NEWSLETTER = ""       # signup form address; the signup box and its privacy note appear once this is set
 HOME_ROWS = 12        # industry posts listed on the home page under the lead
 MIN_TOPIC_POSTS = 3   # smaller topic pages stay out of search until they have enough to read
 
@@ -64,6 +65,8 @@ T = {
               "Market notes are for information only and are not investment advice."],
         links='<a href="/about.html" hreflang="ko">About (Korean)</a> · <a href="/privacy.html" hreflang="ko">Privacy (Korean)</a> · <a href="/en/feed.xml">RSS</a>'),
 }
+NEWSLETTER_PRIVACY = ("<h2>뉴스레터</h2><p>뉴스레터를 구독하면 이메일 주소를 메일 발송에만 씁니다. 주소는 발송 서비스인 스티비에 보관하고, 구독을 끊으면 더 보내지 않습니다. "
+                      "광고가 들어간 메일에는 제목에 (광고)라고 적습니다.</p>")
 ICONS = ['<path d="M4 5h16M4 10h16M4 15h10M4 20h7"/>', '<path d="M4 19l5-6 4 3 7-9"/>',
          '<path d="M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.2l1-6.2L3 9.6l6.2-.9z"/>',
          '<path d="M4 4h16v5H4zM6 9v11h12V9M10 13h4"/>']
@@ -165,6 +168,14 @@ def ad(lang, kind, slot):
             f'<p class="note">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.{en}</p></aside>')
 
 
+def signup(lang):
+    if not NEWSLETTER:
+        return ""
+    head, text, button = (("격주 메일로 받기", "플랜트, 조선, 전력기기 수주와 엔지니어 한줄을 2주에 한 번 보냅니다. 무료이고 언제든 끊을 수 있습니다.", "이메일로 구독하기")
+                          if lang == "ko" else ("Get it by email", "A free Korean-language summary of plant, ship and power orders every two weeks. Unsubscribe any time.", "Subscribe"))
+    return f'<aside class="signup"><div><b>{head}</b><p>{text}</p></div><a href="{esc(NEWSLETTER)}" rel="noopener" target="_blank">{button}</a></aside>'
+
+
 def row(lang, p, dek=True, h="h3"):
     c = p[lang]
     text = f"<p>{esc(c['dek'])}</p>" if dek else ""
@@ -200,7 +211,7 @@ def home(lang, posts):
     body = f"""<div class="mast"><h1>{esc(t['h1'])}</h1><p>{t['updated']} <time datetime="{posts[0]['date']}">{dots(posts[0]['date'])}</time></p></div>{topic_links(lang, posts)}
 <div class="grid"><div class="col-main"><article class="lead"><p class="meta"><span class="tag">{esc(c['tag'])}</span><time datetime="{lead['date']}">{dots(lead['date'])}</time></p>
 <h2><a href="{url(lang, 'a/' + lead['slug'] + '.html')}">{esc(c['title'])}</a></h2><p class="dek">{esc(c['dek'])}</p>{view(lang, c)}{sources(lang, lead)}</article>
-{ad(lang, 'top', 1061906)}
+{signup(lang)}{ad(lang, 'top', 1061906)}
 <section class="block"><h2 class="rule">{t['latest']}</h2><ol class="rows">{''.join(rows)}</ol><p class="more"><a href="{url(lang, 'news/')}">{t['archive']}</a></p></section>
 <section class="block"><h2 class="rule" id="market">{t['market']}</h2><ol class="rows">{market}</ol></section></div>
 <aside class="col-side">{(SRC / f'watch_{lang}.html').read_text(encoding='utf-8')}{ad(lang, 'side', 1061907)}</aside></div>"""
@@ -231,7 +242,7 @@ def article(lang, p, posts):
     paras = "".join(f"<h2>{esc(b[3:])}</h2>" if b.startswith("## ") else f"<p>{esc(b)}</p>" for b in c["body"])
     body = f"""<article class="story"><nav class="crumbs" aria-label="breadcrumb"><a href="{t['home']}">{t['crumb']}</a> › <a href="{topic_url}">{esc(topic)}</a></nav>
 <p class="meta"><span class="tag">{esc(c['tag'])}</span><time datetime="{p['date']}">{dots(p['date'])}</time></p><h1>{esc(c['title'])}</h1><p class="dek">{esc(c['dek'])}</p>{paras}{view(lang, c)}{note}{sources(lang, p)}
-{ad(lang, 'feed', 1061906)}</article>{related}<p class="back"><a href="{t['home']}">{t['back']}</a></p>"""
+{ad(lang, 'feed', 1061906)}</article>{signup(lang)}{related}<p class="back"><a href="{t['home']}">{t['back']}</a></p>"""
     trail = crumbs([(t["crumb"], t["home"]), (topic, topic_url), (c["title"], url(lang, path))])
     return page(lang, path, f"{c['title']} | {t['name']}", short(c["dek"], 110 if lang == "ko" else 160), body,
                 og_type="article", image=image, extra=f'<meta property="article:published_time" content="{when}">' + ld(data) + trail)
@@ -287,7 +298,7 @@ def orders_page(lang, orders, updated):
             head = "".join(f'<th scope="col">{x}</th>' for x in ((ORDER_HEAD[lang][0], "회사와 사업" if ko else "Company and project") + ORDER_HEAD[lang][3:5]))
             blocks += f'<section class="block"><h2 class="rule">{esc(v[n])}</h2><div class="scroll"><table class="orders"><thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table></div></section>'
     body = (f'<div class="mast"><h1>{esc(h1)}</h1><p>{t["updated"]} {dots(updated)}</p></div><p class="intro">{esc(intro)} '
-            f'<a href="{url(lang, "orders/orders.csv")}" download>{"CSV 내려받기" if ko else "Download CSV"}</a></p>{blocks}')
+            f'<a href="{url(lang, "orders/orders.csv")}" download>{"CSV 내려받기" if ko else "Download CSV"}</a></p>{signup(lang)}{blocks}')
     data = ld({"@context": "https://schema.org", "@type": "Dataset", "name": h1, "description": desc, "url": SITE + url(lang, "orders/"), "inLanguage": lang,
                "dateModified": updated, "temporalCoverage": "2026", "creator": {"@type": "Organization", "name": "모아보", "url": SITE + "/"},
                "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": SITE + url(lang, "orders/orders.csv")}]})
@@ -391,7 +402,7 @@ def main():
                     intro=f'<p class="intro">{esc(v[2 + n])}</p>', robots="" if len(mine) >= MIN_TOPIC_POSTS else "noindex,follow")
     for name, title, desc in (("about", "모아보 소개", "모아보가 어떤 뉴스를 고르고 어떻게 쓰는지, 광고와 투자 관련 글은 어떻게 다루는지 설명합니다."),
                               ("privacy", "개인정보 처리방침", "모아보는 회원가입이 없고 방문자 개인정보를 따로 모으지 않습니다. 외부 글꼴과 광고 배너가 쓰는 정보를 안내합니다.")):
-        pages[name + ".html"] = page("ko", name + ".html", f"{title} | 모아보", desc, (SRC / f"{name}.html").read_text(encoding="utf-8"), both=False)
+        pages[name + ".html"] = page("ko", name + ".html", f"{title} | 모아보", desc, (SRC / f"{name}.html").read_text(encoding="utf-8").replace("<!--newsletter-->", NEWSLETTER_PRIVACY if NEWSLETTER else ""), both=False)
     pages["404.html"] = page("ko", "404.html", "페이지를 찾을 수 없습니다 | 모아보", "요청한 주소에 페이지가 없습니다.",
                              (SRC / "404.html").read_text(encoding="utf-8"), both=False, robots="noindex")
 
